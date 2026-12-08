@@ -1,0 +1,96 @@
+arq;caminho;linhas;data_min;data_max;datas_invalidas;preco_nao_numerico;preco_zero_ou_negativo;valor_compra_preenchido;n_uf;n_municipios;n_cnpj;produtos;unidades
+semestral/ca-2021-02.csv;data/raw/lpc/semestral/ca-2021-02.csv;472856;2021-07-01;2021-12-31;0;0;0;0;27;407;11748;DIESEL | DIESEL S10 | ETANOL | GASOLINA | GASOLINA ADITIVADA | GNV;R$ / litro | R$ / m³
+semestral/precos-semestrais-ca/precos-semestrais-ca-2022-01.csv;data/extracted/lpc/semestral/precos-semestrais-ca/precos-semestrais-ca-2022-01.csv;529424;2022-01-03;2022-06-30;0;0;0;0;27;461;12105;DIESEL | DIESEL S10 | ETANOL | GASOLINA | GASOLINA ADITIVADA | GNV;R$ / m³ | R$ / litro
+semestral/ca-2022-02/ca-2022-02.csv;data/extracted/lpc/semestral/ca-2022-02/ca-2022-02.csv;378078;2022-07-01;2022-12-30;0;0;0;0;27;461;13467;DIESEL | DIESEL S10 | ETANOL | GASOLINA | GASOLINA ADITIVADA | GNV;R$ / m³ | R$ / litro
+mensal/2023/precos-diesel-gnv-01.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-01.csv;23438;2023-01-02;2023-01-31;1477;1477;0;0;27;364;5111;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2023/precos-gasolina-etanol-01.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-01.csv;47066;2023-01-02;2023-01-31;0;0;0;0;27;364;6204;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-diesel-gnv-02.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-02.csv;20036;2023-02-01;2023-02-28;0;0;0;0;27;393;5018;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2023/precos-gasolina-etanol-02.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-02.csv;42353;2023-02-01;2023-02-28;0;0;0;0;27;393;6066;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-gasolina-etanol-03.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-03.csv;48856;2023-03-01;2023-03-31;0;0;0;0;27;423;6427;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-diesel-gnv-03.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-03.csv;23308;2023-03-01;2023-03-31;0;0;0;0;27;423;5348;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2023/precos-gasolina-etanol-04.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-04.csv;46420;2023-04-03;2023-04-28;0;0;0;0;27;441;6477;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-diesel-gnv-04.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-04.csv;22196;2023-04-03;2023-04-28;0;0;0;0;27;440;5373;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2023/precos-gasolina-etanol-05.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-05.csv;58490;2023-05-01;2023-05-31;0;0;0;0;27;456;6777;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-diesel-gnv-05.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-05.csv;28087;2023-05-01;2023-05-31;0;0;0;0;27;455;5647;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2023/precos-gasolina-etanol-06.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-06.csv;49041;2023-06-01;2023-06-30;0;0;0;0;27;459;6690;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-diesel-gnv-06.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-06.csv;23762;2023-06-01;2023-06-30;0;0;0;0;27;459;5574;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2023/precos-diesel-gnv-07.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-07.csv;26345;2023-07-03;2023-07-31;0;0;0;0;27;460;5765;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2023/precos-gasolina-etanol-07.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-07.csv;54515;2023-07-03;2023-07-31;0;0;0;0;27;461;6979;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-gasolina-etanol-08.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-08.csv;55970;2023-08-01;2023-08-31;0;0;0;0;27;461;6901;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-diesel-gnv-08.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-08.csv;26955;2023-08-01;2023-08-31;0;0;0;0;27;460;5680;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2023/precos-diesel-gnv-09.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-09.csv;23521;2023-09-01;2023-09-29;0;0;0;0;27;459;5403;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2023/precos-gasolina-etanol-09.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-09.csv;48730;2023-09-01;2023-09-29;0;0;0;0;27;460;6582;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-gasolina-etanol-10.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-10.csv;57475;2023-10-02;2023-10-31;0;0;0;0;27;459;6617;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-diesel-gnv-10.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-10.csv;27825;2023-10-02;2023-10-31;0;0;0;0;27;459;5451;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2023/precos-gasolina-etanol-11.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-11.csv;52543;2023-11-01;2023-11-30;0;0;0;0;27;459;6933;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-diesel-gnv-11.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-11.csv;25358;2023-11-01;2023-11-30;0;0;0;0;27;459;5696;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2023/precos-gasolina-etanol-12.csv;data/raw/lpc/mensal/2023/precos-gasolina-etanol-12.csv;49453;2023-12-01;2023-12-29;0;0;0;0;27;458;6634;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2023/precos-diesel-gnv-12.csv;data/raw/lpc/mensal/2023/precos-diesel-gnv-12.csv;23734;2023-12-01;2023-12-29;0;0;0;0;27;458;5429;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2024/precos-diesel-gnv-01.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-01.csv;28787;2024-01-01;2024-01-31;0;0;0;0;27;458;5711;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2024/precos-gasolina-etanol-01.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-01.csv;59865;2024-01-01;2024-01-31;0;0;0;0;27;459;6981;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-gasolina-etanol-02.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-02.csv;51094;2024-02-01;2024-02-29;0;0;0;0;27;459;6708;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-diesel-gnv-02.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-02.csv;24641;2024-02-01;2024-02-29;0;0;0;0;27;459;5497;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2024/precos-gasolina-etanol-03.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-03.csv;49906;2024-03-01;2024-03-29;0;0;0;0;27;460;6686;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-diesel-gnv-03.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-03.csv;24215;2024-03-01;2024-03-29;0;0;0;0;27;460;5503;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2024/precos-diesel-gnv-04.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-04.csv;28420;2024-04-01;2024-04-30;0;0;0;0;27;460;5848;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2024/precos-gasolina-etanol-04.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-04.csv;59202;2024-04-01;2024-04-30;0;0;0;0;27;460;7143;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-diesel-gnv-05.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-05.csv;24993;2024-05-01;2024-05-31;0;0;0;0;27;455;5768;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2024/precos-gasolina-etanol-05.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-05.csv;52242;2024-05-01;2024-05-31;0;0;0;0;27;455;7062;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-gasolina-etanol-06.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-06.csv;49974;2024-06-03;2024-06-28;0;0;0;0;27;454;6887;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-diesel-gnv-06.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-06.csv;23815;2024-06-03;2024-06-28;0;0;0;0;27;453;5598;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2024/precos-gasolina-etanol-07.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-07.csv;53650;2024-07-01;2024-07-31;0;0;0;0;27;351;6031;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-diesel-gnv-07.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-07.csv;24928;2024-07-01;2024-07-31;0;0;0;0;27;351;4926;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2024/precos-diesel-gnv-08.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-08.csv;20975;2024-08-01;2024-08-30;0;0;0;0;27;352;4679;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2024/precos-gasolina-etanol-08.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-08.csv;45119;2024-08-01;2024-08-30;0;0;0;0;27;352;5772;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-diesel-gnv-09.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-09.csv;23060;2024-09-02;2024-09-30;0;0;0;0;27;355;4709;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2024/precos-gasolina-etanol-09.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-09.csv;49935;2024-09-02;2024-09-30;0;0;0;0;27;355;5810;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-diesel-gnv-10.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-10.csv;22521;2024-10-01;2024-10-31;0;0;0;0;27;356;4904;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2024/precos-gasolina-etanol-10.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-10.csv;48777;2024-10-01;2024-10-31;0;0;0;0;27;356;6071;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-diesel-gnv-11.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-11.csv;19326;2024-11-01;2024-11-29;0;0;0;0;27;352;4399;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2024/precos-gasolina-etanol-11.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-11.csv;42360;2024-11-01;2024-11-29;0;0;0;0;27;352;5485;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-gasolina-etanol-12.csv;data/raw/lpc/mensal/2024/precos-gasolina-etanol-12.csv;48620;2024-12-02;2024-12-31;0;0;0;0;27;351;5408;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2024/precos-diesel-gnv-12.csv;data/raw/lpc/mensal/2024/precos-diesel-gnv-12.csv;22111;2024-12-02;2024-12-31;0;0;0;0;27;351;4307;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2025/precos-diesel-gnv-01.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-01.csv;21307;2025-01-01;2025-01-31;0;0;0;0;27;383;4615;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2025/precos-gasolina-etanol-01.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-01.csv;46509;2025-01-01;2025-01-31;0;0;0;0;27;383;5784;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-gasolina-etanol-02.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-02.csv;44290;2025-02-03;2025-02-28;0;0;0;0;27;394;5846;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-diesel-gnv-02.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-02.csv;20216;2025-02-03;2025-02-28;0;0;0;0;27;394;4627;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2025/precos-diesel-gnv-03.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-03.csv;23580;2025-03-03;2025-03-31;0;0;0;0;27;405;4819;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2025/precos-gasolina-etanol-03.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-03.csv;51685;2025-03-03;2025-03-31;0;0;0;0;27;405;6091;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-gasolina-etanol-04.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-04.csv;49626;2025-04-01;2025-04-30;0;0;0;0;27;397;6028;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-diesel-gnv-04.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-04.csv;22618;2025-04-01;2025-04-30;0;0;0;0;27;397;4794;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2025/precos-gasolina-etanol-05.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-05.csv;46910;2025-05-01;2025-05-30;0;0;0;0;27;389;5893;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-diesel-gnv-05.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-05.csv;21329;2025-05-01;2025-05-30;0;0;0;0;27;389;4632;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2025/precos-gasolina-etanol-06.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-06.csv;49976;2025-06-02;2025-06-30;0;0;0;0;27;386;5645;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-diesel-gnv-06.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-06.csv;22363;2025-06-02;2025-06-30;0;0;0;0;27;386;4479;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2025/precos-gasolina-etanol-07.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-07.csv;45181;2025-07-01;2025-07-31;0;0;0;0;27;380;5702;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-diesel-gnv-07.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-07.csv;20135;2025-07-01;2025-07-31;0;0;0;0;27;380;4530;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2025/precos-diesel-gnv-08.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-08.csv;16299;2025-08-01;2025-08-29;0;0;0;0;27;292;3702;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2025/precos-gasolina-etanol-08.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-08.csv;37623;2025-08-01;2025-08-29;0;0;0;0;27;292;4766;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-diesel-gnv-09.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-09.csv;19313;2025-09-01;2025-09-30;0;0;0;0;27;320;4016;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2025/precos-gasolina-etanol-09.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-09.csv;44955;2025-09-01;2025-09-30;0;0;0;0;27;322;5167;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-diesel-gnv-10.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-10.csv;19180;2025-10-01;2025-10-31;0;0;0;0;27;332;4260;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2025/precos-gasolina-etanol-10.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-10.csv;43679;2025-10-01;2025-10-31;0;0;0;0;27;332;5523;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-diesel-gnv-11.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-11.csv;19158;2025-11-03;2025-11-28;0;0;0;0;27;392;4431;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2025/precos-gasolina-etanol-11.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-11.csv;43066;2025-11-03;2025-11-28;0;0;0;0;27;392;5613;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2025/precos-diesel-gnv-12.csv;data/raw/lpc/mensal/2025/precos-diesel-gnv-12.csv;23244;2025-12-01;2025-12-31;0;0;0;0;27;397;4548;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2025/precos-gasolina-etanol-12.csv;data/raw/lpc/mensal/2025/precos-gasolina-etanol-12.csv;52336;2025-12-01;2025-12-31;0;0;0;0;27;397;5737;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/01-dados-abertos-precos-diesel-gnv.csv;data/raw/lpc/mensal/2026/01-dados-abertos-precos-diesel-gnv.csv;20425;2026-01-01;2026-01-30;0;0;0;0;27;402;4531;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2026/01-dados-abertos-precos-gasolina-etanol.csv;data/raw/lpc/mensal/2026/01-dados-abertos-precos-gasolina-etanol.csv;45234;2026-01-01;2026-01-30;0;0;0;0;27;402;5720;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/02-dados-abertos-precos-diesel-gnv.csv;data/raw/lpc/mensal/2026/02-dados-abertos-precos-diesel-gnv.csv;20089;2026-02-02;2026-02-28;0;0;0;0;27;403;4772;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2026/02-cados-abertos-preco-gasolina-etanol.csv;data/raw/lpc/mensal/2026/02-cados-abertos-preco-gasolina-etanol.csv;44931;2026-02-02;2026-02-28;0;0;0;0;27;403;6040;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/03-dados-abertos-precos-diesel-gnv.csv;data/raw/lpc/mensal/2026/03-dados-abertos-precos-diesel-gnv.csv;23775;2026-03-02;2026-03-31;0;0;0;0;27;414;4649;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2026/03-dados-abertos-precos-gasolina-etanol.csv;data/raw/lpc/mensal/2026/03-dados-abertos-precos-gasolina-etanol.csv;53388;2026-03-02;2026-03-31;0;0;0;0;27;414;5821;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/04-dados-abertos-precos-gasolina-etanol;data/raw/lpc/mensal/2026/04-dados-abertos-precos-gasolina-etanol;48319;2026-04-01;2026-04-30;0;0;0;0;27;414;5995;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/04-dados-abertos-precos-diesel-gnv;data/raw/lpc/mensal/2026/04-dados-abertos-precos-diesel-gnv;21759;2026-04-01;2026-04-30;0;0;0;0;27;413;4808;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2026/05-dados-abertos-precos-diesel-gnv.csv;data/raw/lpc/mensal/2026/05-dados-abertos-precos-diesel-gnv.csv;20900;2026-05-01;2026-05-29;0;0;0;0;27;413;4813;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2026/05-dados-abertos-precos-gasolina-etanol.csv;data/raw/lpc/mensal/2026/05-dados-abertos-precos-gasolina-etanol.csv;45723;2026-05-01;2026-05-29;0;0;0;0;27;414;5985;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/06-dados-abertos-precos-2026-06-gasolina-etanol.csv;data/raw/lpc/mensal/2026/06-dados-abertos-precos-2026-06-gasolina-etanol.csv;53454;2026-06-01;2026-06-30;0;0;0;0;27;413;5779;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/06-dados-abertos-precos-2026-06-diesel-gnv.csv;data/raw/lpc/mensal/2026/06-dados-abertos-precos-2026-06-diesel-gnv.csv;24421;2026-06-01;2026-06-30;0;0;0;0;27;413;4696;DIESEL | DIESEL S10 | GNV;R$ / m³ | R$ / litro
+mensal/2026/07-dados-abertos-precos-gasolina-etanol.csv;data/raw/lpc/mensal/2026/07-dados-abertos-precos-gasolina-etanol.csv;49424;2026-07-01;2026-07-31;0;0;0;0;27;414;5678;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/07-dados-abertos-precos-diesel-gnv.csv;data/raw/lpc/mensal/2026/07-dados-abertos-precos-diesel-gnv.csv;22625;2026-07-01;2026-07-31;0;0;0;0;27;414;4609;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2026/08-dados-abertos-precos-2026-08-diesel-gnv.csv;data/raw/lpc/mensal/2026/08-dados-abertos-precos-2026-08-diesel-gnv.csv;23915;2026-08-03;2026-08-31;0;0;0;0;27;411;4562;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2026/08-dados-abertos-precos-2026-08-gasolina-etanol.csv;data/raw/lpc/mensal/2026/08-dados-abertos-precos-2026-08-gasolina-etanol.csv;51856;2026-08-03;2026-08-31;0;0;0;0;27;411;5618;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/09-dados-abertos-precos-2026-09-diesel-gnv.csv;data/raw/lpc/mensal/2026/09-dados-abertos-precos-2026-09-diesel-gnv.csv;23320;2026-09-01;2026-09-30;0;0;0;0;27;416;4715;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2026/09-dados-abertos-precos-2026-09-gasolina-etanol.csv;data/raw/lpc/mensal/2026/09-dados-abertos-precos-2026-09-gasolina-etanol.csv;50717;2026-09-01;2026-09-30;0;0;0;0;27;416;5838;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro
+mensal/2026/10-diesel-gnv.csv;data/raw/lpc/mensal/2026/10-diesel-gnv.csv;22473;2026-10-01;2026-10-30;0;0;0;0;27;417;4799;DIESEL | DIESEL S10 | GNV;R$ / litro | R$ / m³
+mensal/2026/10-gasolina-etanol.csv;data/raw/lpc/mensal/2026/10-gasolina-etanol.csv;48992;2026-10-01;2026-10-30;0;0;0;0;27;417;5956;ETANOL | GASOLINA | GASOLINA ADITIVADA;R$ / litro

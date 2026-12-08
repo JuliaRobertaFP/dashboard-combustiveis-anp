@@ -1,0 +1,41 @@
+fonte;produto_na_fonte;codigo;classe_uso;entra_indicador_automotivo;observacao
+LPC;GASOLINA;;automotivo;sim (preco, linha propria);Gasolina C comum vendida no posto
+LPC;GASOLINA ADITIVADA;;automotivo;sim (preco, linha propria);nunca somar ou mediar com GASOLINA
+LPC;ETANOL;;automotivo;sim (preco);etanol hidratado
+LPC;DIESEL;;automotivo (S500);sim (preco, linha propria);NT 43/2020: a pesquisa abrange oleo diesel S-500 e S10; nunca mediar com DIESEL S10
+LPC;DIESEL S10;;automotivo (S10);sim (preco, linha propria);
+LPC;GNV;;automotivo;a decidir;unidade R$/m3, nao comparavel com R$/litro; fora da especificacao atual
+Segmento;GASOLINA C;;automotivo;sim (volume);sem separacao comum/aditivada/premium; no SIMP todos os codigos vendidos a postos sao automotivos
+Segmento;ETANOL HIDRATADO;;automotivo;sim (volume);sem separacao comum/aditivado
+Segmento;OLEO DIESEL;;misto (inclui maritimo);nao;indicio forte de inclusao de DMA-MGO vendido a postos; sem separacao por tipo
+Diesel por tipo;OLEO DIESEL S-10;;rodoviario;nao (sem segmento);todos os segmentos somados
+Diesel por tipo;OLEO DIESEL S-500;;rodoviario;nao (sem segmento);todos os segmentos somados
+Diesel por tipo;OLEO DIESEL MARITIMO;;maritimo;nao;
+Diesel por tipo;OLEO DIESEL S-1800;;nao rodoviario;nao;Res. ANP 45/2012
+Diesel por tipo;OLEO DIESEL (OUTROS );;nao rodoviario/indefinido;nao;
+SIMP;OLEO DIESEL B S10 - COMUM;820101034;rodoviario;complementar;unica base com tipo x destino
+SIMP;OLEO DIESEL B S10 - ADITIVADO;820101033;rodoviario;complementar;
+SIMP;OLEO DIESEL B S500 - COMUM;820101012;rodoviario;complementar;
+SIMP;OLEO DIESEL B S500 - ADITIVADO;820101013;rodoviario;complementar;
+SIMP;DMA - MGO;420201001;maritimo;nao;1,35 milhao m3 vendidos a postos no recorte
+SIMP;DMB - MDO;420201003;maritimo;nao;
+SIMP;DIESEL MARITIMO - DMA B2;820101017;maritimo;nao;
+SIMP;DIESEL B S500 PARA GERACAO DE ENERGIA ELETRICA;820101027;geracao de energia;nao;
+SIMP;DIESEL B S10 PARA GERACAO DE ENERGIA ELETRICA;820101032;geracao de energia;nao;
+SIMP;DIESEL B S1800 NAO RODOVIARIO PARA GERACAO DE ENERGIA ELETRICA;820101026;geracao de energia;nao;
+SIMP;OLEO DIESEL B S1800 NAO RODOVIARIO - COMUM;820101003;nao rodoviario;nao;
+SIMP;OLEO DIESEL B S1800 NAO RODOVIARIO - ADITIVADO;820101011;nao rodoviario;nao;
+SIMP;OUTROS OLEOS DIESEL;420301002;nao rodoviario/indefinido;nao;65 mil m3 vendidos a postos
+SIMP;DIESEL B2 ESPECIAL - 200 PPM ENXOFRE;820101022;indefinido;nao;uso nao documentado; excluido por precaucao
+SIMP;DIESEL B15;820101005;indefinido;nao;
+SIMP;OLEO DIESEL S10 B20 AUTORIZATIVO;820101030;uso autorizativo especifico;nao;
+SIMP;OLEO DIESEL S10 B30 AUTORIZATIVO;820101025;uso autorizativo especifico;nao;
+SIMP;GASOLINA C COMUM / ADITIVADA / PREMIUM / PREMIUM ADITIVADA;320102001/002/003/005;automotivo;complementar;
+SIMP;GASOLINA C FORA DE ESPECIFICACAO;320102004;fora de especificacao;nao;
+SIMP;ETANOL HIDRATADO COMUM / ADITIVADO;810101001/002;automotivo;complementar;
+SIMP;OLEOS COMBUSTIVEIS (A1, B1, B2, maritimo, xisto, outros);510*/560*;industrial/maritimo;nao;nenhuma venda a postos
+F3;OLEO DIESEL B S10/S500 - COMUM / ADITIVADO;;rodoviario;complementar (se validado);
+F3;OLEO DIESEL B S10/S500 PARA GERACAO DE ENERGIA ELETRICA;;geracao de energia;nao;
+F3;OLEO DIESEL B S1800 NAO RODOVIARIO COMUM / ADITIVADO;;nao rodoviario;nao;
+F3;GASOLINA C COMUM / ADITIVADA / PREMIUM;;automotivo;complementar (se validado);cada produto em linha propria
+F3;ETANOL HIDRATADO COMUM / ADITIVADO;;automotivo;complementar (se validado);sem ICMS-ST

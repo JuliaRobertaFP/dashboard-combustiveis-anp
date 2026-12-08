@@ -1,0 +1,23 @@
+semestre;produto;uso;meses;situacao;volume_milhoes_litros;variacao_pct_semestre_anterior
+2S2021;Etanol hidratado;indicador principal;3;Parcial (3 meses);3518.0;
+1S2022;Etanol hidratado;indicador principal;6;Completo;7524.8;
+2S2022;Etanol hidratado;indicador principal;6;Completo;7571.5;0.62
+1S2023;Etanol hidratado;indicador principal;6;Completo;6818.8;-9.94
+2S2023;Etanol hidratado;indicador principal;6;Completo;9071.5;33.04
+1S2024;Etanol hidratado;indicador principal;6;Completo;10528.9;16.07
+2S2024;Etanol hidratado;indicador principal;6;Completo;10843.4;2.99
+1S2025;Etanol hidratado;indicador principal;6;Completo;10427.5;-3.84
+2S2025;Etanol hidratado;indicador principal;6;Completo;10458.7;0.3
+1S2026;Etanol hidratado;indicador principal;6;Completo;10236.4;-2.13
+2S2026;Etanol hidratado;indicador principal;4;Parcial (4 meses);8055.7;
+2S2021;Gasolina C;indicador principal;3;Parcial (3 meses);11028.7;
+1S2022;Gasolina C;indicador principal;6;Completo;19646.3;
+2S2022;Gasolina C;indicador principal;6;Completo;23168.5;17.93
+1S2023;Gasolina C;indicador principal;6;Completo;23021.6;-0.63
+2S2023;Gasolina C;indicador principal;6;Completo;22770.3;-1.09
+1S2024;Gasolina C;indicador principal;6;Completo;21288.8;-6.51
+2S2024;Gasolina C;indicador principal;6;Completo;22887.3;7.51
+1S2025;Gasolina C;indicador principal;6;Completo;22171.1;-3.13
+2S2025;Gasolina C;indicador principal;6;Completo;24247.9;9.37
+1S2026;Gasolina C;indicador principal;6;Completo;23414.6;-3.44
+2S2026;Gasolina C;indicador principal;4;Parcial (4 meses);15804.7;
