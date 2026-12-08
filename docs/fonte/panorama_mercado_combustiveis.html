@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Combustíveis no Brasil: o que mudou em cinco anos</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: #24313f; font: 9.8pt/1.4 "Segoe UI", Arial, sans-serif; }
+  main { width: 210mm; height: 296mm; margin: 0 auto; padding: 10mm 14mm 8mm; display: flex; flex-direction: column; justify-content: space-between; }
+  h1 { font-size: 20pt; line-height: 1.2; margin: 0 0 1mm; color: #12304f; }
+  .sub { margin: 0; color: #5c6a78; font-size: 9.5pt; }
+  .tese { margin: 3.5mm 0 0; padding-top: 3.5mm; border-top: 1.5pt solid #12304f; font-size: 11pt; line-height: 1.42; }
+  .par { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8mm; }
+  h2 { white-space: nowrap; font-size: 11.6pt; line-height: 1.25; margin: 0 0 2.2mm; color: #12304f; }
+  .fig { display: block; width: 100%; height: 60mm; border-radius: 1.5mm; }
+  ul { margin: 3mm 0 0; padding-left: 4.2mm; }
+  li { margin-bottom: 1.3mm; }
+  .nota { margin: 2mm 0 0; font-size: 9pt; color: #5c6a78; }
+  .r1 .fig { height: 51mm; } table { white-space: nowrap; width: 100%; height: 51mm; border-collapse: collapse; font-size: 10.3pt; }
+  th { text-align: left; font-weight: 600; color: #5c6a78; font-size: 9.5pt; }
+  th, td { padding: 0 2.5mm; border-bottom: .5pt solid #dfe4e9; }
+  th:last-child, td:last-child { text-align: right; }
+  .sim td { font-weight: 600; background: #e8f3ee; }
+  footer { border-top: .6pt solid #c9d1d9; padding-top: 2.5mm; font-size: 8.8pt; line-height: 1.42; color: #5c6a78; }
+  footer p { margin: 0 0 1mm; }
+  a { color: #1c5fae; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Combustíveis no Brasil: o que mudou em cinco anos</h1>
+    <p class="sub">Outubro de 2021 a outubro de 2026, com dados da ANP. Complemento ao relatório executivo.</p>
+    <p class="tese">O diesel e a gasolina seguiram caminhos diferentes. O etanol alternou períodos de vantagem e ganhou participação nas vendas. O Norte se tornou a região com a gasolina mais cara.</p>
+  </header>
+
+  <div class="par r1">
+    <section>
+      <h2>1. O diesel não acompanha a gasolina</h2>
+      <img class="fig" src="../img/panorama_precos.png" alt="Dashboard: evolução semestral dos preços da gasolina comum e do diesel S10">
+      <ul>
+        <li><strong>2S2022:</strong> a gasolina caiu 23,9% e o diesel S10 subiu 9,1%. A média do diesel só recuou no semestre seguinte (−17,9%).</li>
+        <li><strong>1S2026:</strong> o diesel subiu 12,7%, a maior alta entre semestres comparáveis. A gasolina subiu 5,9%.</li>
+        <li><strong>Outubro de 2026:</strong> diesel 12,4% acima da gasolina.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>2. O etanol é competitivo por ciclos</h2>
+      <table>
+        <tr><th>Período</th><th>Preço do etanol ÷ gasolina</th></tr>
+        <tr><td>Out/2021 a jul/2023</td><td>72,7% a 82,1%</td></tr>
+        <tr class="sim"><td>Ago/2023 a dez/2024</td><td>66,0% a 70,0%</td></tr>
+        <tr><td>Jan/2025 a abr/2026</td><td>70,5% a 75,5%</td></tr>
+        <tr class="sim"><td>Mai/2026 a out/2026</td><td>64,6% a 69,1%</td></tr>
+      </table>
+      <ul>
+        <li><strong>Dois ciclos até 70%</strong>, com mínimo em ago/2026.</li>
+        <li><strong>A vantagem não é nacional:</strong> 10 das 27 UFs estavam em até 70% entre jul e out/2026, ante 4 no 1S2026.</li>
+      </ul>
+      <p class="nota">Médias mensais do Brasil. Os 70% são uma referência de mercado: o ponto de equilíbrio varia conforme o veículo.</p>
+    </section>
+  </div>
+
+  <div class="par">
+    <section>
+      <h2>3. O Norte tem a gasolina mais cara</h2>
+      <img class="fig" src="../img/panorama_mapa.png" alt="Dashboard: mapa do preço médio da gasolina comum por UF em 2026">
+      <ul>
+        <li><strong>Região mais cara desde o 1S2023.</strong> Diferença para o Sudeste: de 3,0% no 1S2022 para 9,1% no 1S2026.</li>
+        <li><strong>Nesse intervalo, o preço caiu em 22 UFs.</strong> As cinco sem queda são do Norte: RR, AP, AM, AC e RO.</li>
+      </ul>
+      <p class="nota">Pará e Tocantins tiveram queda. Em AC, AP e RR, a pesquisa é irregular, e os valores são indicativos.</p>
+    </section>
+    <section>
+      <h2>4. O etanol ganhou participação no mercado</h2>
+      <img class="fig" src="../img/panorama_participacao.svg" alt="Participação do etanol hidratado no volume de gasolina C e etanol vendido a postos, por semestre">
+      <ul>
+        <li><strong>Mudança de patamar:</strong> a participação era de 27,7% no 1S2022, caiu a 22,9% no 1S2023 e chegou a 33,1% no 1S2024. Desde então, ficou acima de 30%.</li>
+        <li><strong>Os dois volumes cresceram</strong> entre o 1S2022 e o 1S2026: etanol, 36,0%; gasolina C, 19,2%.</li>
+      </ul>
+      <p class="nota">Participação em litros, sem equivalência energética. Os dados não comprovam substituição direta da gasolina.</p>
+    </section>
+  </div>
+
+  <footer>
+    <p><strong>Como ler.</strong> 1S e 2S: primeiro e segundo semestre; 2S2021 e 2S2026 são parciais (3 e 4 meses). Os preços vêm de uma amostra de postos. Faixas cinza e contornos pontilhados: cobertura reduzida. Mapa: tom escuro, preço maior. Variações semestrais comparam os mesmos municípios; as demais usam médias e podem refletir mudanças na amostra. Os dados não mostram causas.</p>
+    <p><strong>Fonte:</strong> ANP, Levantamento de Preços de Combustíveis e Vendas por Segmento. Imagens 1 e 3: dashboard do projeto. Detalhes: <a href="https://github.com/JuliaRobertaFP/dashboard-combustiveis-anp/blob/main/docs/anexo_tecnico_mercado.md">anexo técnico</a>.</p>
+  </footer>
+</main>
+</body>
+</html>

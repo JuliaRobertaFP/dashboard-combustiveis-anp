@@ -6,6 +6,7 @@ Painel interativo de **preços ao consumidor** e **volume vendido a postos reven
 
 - **Dashboard V2:** [abrir no Claude](https://claude.ai/artifact/WTsowxNnCzrYB7G72UA3o6)
 - **Relatório executivo, estudo de caso TransHorizonte:** [`docs/relatorio_executivo_transhorizonte_v7.md`](docs/relatorio_executivo_transhorizonte_v7.md), com a estratégia de abastecimento de uma transportadora fictícia: onde comprar diesel em cada rota, economia potencial, condições e riscos
+- **Panorama do mercado, 2021 a 2026:** [`docs/panorama_mercado_combustiveis.pdf`](docs/panorama_mercado_combustiveis.pdf), complemento ao relatório executivo com os principais movimentos de preço e volume ([versão para leitura no GitHub](docs/panorama_mercado_combustiveis.md) e [anexo técnico](docs/anexo_tecnico_mercado.md))
 - **Relatório executivo para gestão de frota:** [`docs/relatorio_executivo_frota.md`](docs/relatorio_executivo_frota.md), versão curta, centrada no diesel, sobre o cenário geral de preços
 
 ## Principais resultados
@@ -17,9 +18,9 @@ Todos os valores são da ANP, de outubro de 2021 a outubro de 2026.
   - Desde o primeiro semestre de 2023 subiu 23,0%, e no primeiro semestre de 2026 estava ainda 6,6% abaixo do mesmo semestre de 2022.
 - **O diesel tem calendário próprio.**
   - No segundo semestre de 2022 subiu 9,1% enquanto a gasolina caía 23,9%.
-  - No primeiro semestre de 2026 teve a maior alta semestral do período, de 12,7%.
+  - No primeiro semestre de 2026 teve a maior alta entre semestres comparáveis, de 12,7%.
 - **O etanol é competitivo por ciclos.**
-  - A razão etanol/gasolina ficou em até 70% de agosto de 2023 a dezembro de 2024 e de novo desde maio de 2026, com mínimo de 64,7% em agosto de 2026.
+  - A razão etanol/gasolina ficou em até 70% de agosto de 2023 a dezembro de 2024 e de novo desde maio de 2026, com mínimo de 64,6% em agosto de 2026.
   - A regra dos 70% é uma referência de mercado, não uma conclusão da ANP.
 - **O Norte ficou mais caro.** O prêmio da região sobre o Sudeste na gasolina comum passou de 3,0% para cerca de 9–10%. As únicas UFs com preço maior em 2026 do que em 2022 são do Norte.
 - **O etanol ganhou um degrau no volume.** A participação em litros vendidos a postos subiu de 22,9% para cerca de 30–33% e se manteve.
