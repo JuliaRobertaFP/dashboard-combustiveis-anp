@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercado Brasileiro de Combustíveis (ANP) — V2 com assistente de IA</title>
+<style>
+/* VOICE: painel analítico da V1, sem mudança de identidade
+   IDEA: a mesma tela da V1 com uma coluna de conversa ao lado
+   PICTURE: mapa, ranking e gráficos da V1, desenhados pelo mesmo código
+   COLOUR and TYPE: azul-marinho da V1; fontes do sistema no lugar das do tipo Data
+   LAYOUT: painel à esquerda e assistente fixo à direita; abaixo de 1100px o assistente vai para o fim */
+:root{color-scheme:dark;--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif}
+html,body{margin:0;background:#0b1a33}
+[hidden]{display:none!important}
+#dash-root{--dash-gutter:0}
+.anp{container-type:inline-size;--bg:#0b1a33;--panel:#112546;--line:#24406b;--fg:#e8eef8;--muted:#9fb2cf;--warn:#f5b84a;background:var(--bg);color:var(--fg);font-family:var(--font-anthropic-sans);min-height:100vh;padding:20px 24px 32px;box-sizing:border-box;font-size:14px}
+.anp *{box-sizing:border-box}
+.anp h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:28px;line-height:1.2;margin:0 0 4px}
+.anp h2{font-size:16px;font-weight:600;margin:0 0 2px}
+.anp h3{font-size:13px;font-weight:500;color:var(--muted);margin:0 0 6px}
+.anp p{margin:0}
+.anp .sub,.anp .cap{color:var(--muted);font-size:12.5px}
+.anp-head{display:flex;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;align-items:flex-start}
+.anp .ia-guia{margin-top:8px;font-size:12.5px;line-height:1.5;color:#c9d6ea;max-width:640px;border-left:2px solid #4c9aff;padding-left:10px}
+.anp .ia-guia strong{color:var(--fg)}
+.anp-sobre{max-width:100%}
+.anp-sobre>summary{list-style:none;cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:13px;display:inline-block}
+.anp-sobre>summary::-webkit-details-marker{display:none}
+.anp-sobre[open]>summary{background:#16305a}
+.anp-sobre .corpo{margin-top:10px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:13px;line-height:1.5;max-width:760px}
+.anp-sobre dt{font-weight:600;margin-top:8px}
+.anp-sobre dd{margin:2px 0 0;color:#c9d6ea}
+.anp-filtros{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;padding:10px 12px;margin:14px 0;background:rgba(11,26,51,.97);border:1px solid var(--line);border-radius:10px}
+.anp-filtros label{display:flex;flex-direction:column;font-size:11.5px;color:var(--muted);gap:4px}
+.anp-sel{background:#0f2140;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font:inherit;font-size:13.5px;min-width:110px}
+.anp-btn{background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+.anp-btn:hover{background:#16305a}
+.anp-chip{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.anp-chip b{color:var(--fg)}
+.anp-banner{border:1px solid #8a6a2a;background:rgba(245,184,74,.10);color:#fbe3b0;border-radius:10px;padding:10px 14px;font-size:13.5px;line-height:1.5;margin-bottom:14px}
+.anp-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@container (max-width:900px){.anp-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (max-width:460px){.anp-kpis{grid-template-columns:1fr}.anp{padding:14px}}
+.anp .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.anp .big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:30px;line-height:1.15;font-variant-numeric:tabular-nums;margin-bottom:4px;overflow-wrap:anywhere}
+.anp .big.peq{font-size:19px;line-height:1.3}
+.anp .aviso{color:var(--warn);font-size:12px;margin-top:4px}
+.anp .amostra{color:var(--muted);font-size:12.5px;margin:8px 2px 0}
+.anp-geo{display:grid;grid-template-columns:3fr 2fr;gap:12px;margin-top:12px}
+@container (max-width:760px){.anp-geo{grid-template-columns:1fr}}
+.anp .map-box{position:relative;min-height:320px;margin-top:8px}
+.anp .rank-box{position:relative;min-height:320px;margin-top:8px}
+.anp .chart{position:relative;min-height:320px;margin-top:8px}
+.anp .bloco{margin-top:12px}
+.anp .tip{position:absolute;pointer-events:none;background:#06122a;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.45;color:var(--fg);box-shadow:0 6px 18px rgba(0,0,0,.45);width:max-content;max-width:270px;z-index:3}
+.anp .tip .t{font-weight:600;margin-bottom:2px}
+.anp .tip .w{color:var(--warn)}
+.anp .tip .m{color:var(--muted)}
+.anp .nota{color:var(--muted);font-size:12px;line-height:1.5;margin-top:8px}
+.anp svg text{fill:var(--muted);font-size:11px;font-family:var(--font-anthropic-sans)}
+.anp svg text.parc{fill:var(--warn);font-size:10px}
+.anp svg text.val{fill:var(--fg)}
+.anp .axis path{stroke:none}
+.anp .axis line{stroke:#1f3a63}
+.anp .toggles{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12.5px}
+.anp .toggles label{display:flex;align-items:center;gap:5px;cursor:pointer}
+.anp .sw{display:inline-block;width:14px;height:4px;border-radius:2px}
+.anp .sw.hat{height:10px;width:12px;background-image:repeating-linear-gradient(45deg,currentColor 0 2px,transparent 2px 5px);border:1px solid currentColor;border-radius:2px}
+.anp .leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12.5px;align-items:center}
+.anp .leg span{display:inline-flex;align-items:center;gap:6px}
+.anp .diesel{border:1px dashed var(--line);border-radius:8px;padding:10px 12px;margin-top:10px;font-size:13px;color:#d8e2f2}
+.anp .msg{color:var(--muted);font-size:13px;padding:24px 4px}
+.anp .maplegend{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--muted);margin-top:6px;flex-wrap:wrap}
+.anp .maplegend .grad{width:140px;height:8px;border-radius:4px;background:linear-gradient(90deg,#1d3b66,#7cc4ff)}
+.anp-foot{margin-top:22px;color:var(--muted);font-size:12px;line-height:1.6;border-top:1px solid var(--line);padding-top:12px}
+.dash-skeleton{color:transparent!important;background:linear-gradient(90deg,#11284b,#17335f,#11284b);background-size:200% 100%;animation:anp-sk 1.4s ease-in-out infinite;border-radius:6px}
+@keyframes anp-sk{0%{background-position:100% 0}100%{background-position:-100% 0}}
+@media (prefers-reduced-motion:reduce){.dash-skeleton{animation:none}}
+.v2{display:grid;grid-template-columns:minmax(0,1fr) 400px;background:#0b1a33;min-height:100vh}
+.v2-main{min-width:0}
+.anp .versao{display:inline-block;margin-top:8px;font-size:12px;color:#0b1a33;background:#7cc4ff;border-radius:4px;padding:2px 8px;font-weight:600}
+.anp .ia-btn{margin-top:10px;background:transparent;color:#7cc4ff;border:1px solid #2d5a92;border-radius:6px;padding:4px 10px;font:inherit;font-size:12px;cursor:pointer}
+.anp .ia-btn:hover,.anp .ia-btn:focus-visible{background:#16305a;outline:none}
+.anp .card.ia-alvo{box-shadow:0 0 0 2px #7cc4ff}
+.ia{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;background:#0e2142;border-left:1px solid #24406b;color:#e8eef8;font-family:var(--font-anthropic-sans);font-size:14px}
+.ia *{box-sizing:border-box}
+.ia-topo{padding:16px 16px 10px;border-bottom:1px solid #24406b}
+.ia-topo h2{margin:0;font-size:16px;font-weight:600}
+.ia-aviso{margin:8px 0 0;font-size:12px;line-height:1.5;color:#c9d6ea}
+.ia-estado{margin:8px 0 0;font-size:12px;line-height:1.45;color:#f5b84a}
+.ia-estado.ok{color:#3ddc97}
+.ia-ctx{margin:8px 0 0;font-size:12px;color:#9fb2cf;line-height:1.5}
+.ia-ctx b{color:#e8eef8;font-weight:600}
+.ia-foco{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:12px;color:#e8eef8;background:#16305a;border-radius:6px;padding:4px 6px 4px 10px;width:max-content;max-width:100%}
+.ia-foco button{background:none;border:0;color:#9fb2cf;cursor:pointer;font-size:14px;line-height:1;padding:2px 4px}
+.ia-msgs{flex:1;overflow-y:auto;padding:12px 16px;display:flex;flex-direction:column;gap:10px}
+.ia-sug{display:flex;flex-direction:column;gap:6px}
+.ia-sug p{margin:0 0 2px;font-size:12px;color:#9fb2cf}
+.ia-sug button{text-align:left;background:#112546;border:1px solid #24406b;color:#dbe5f3;border-radius:8px;padding:8px 10px;font:inherit;font-size:12.5px;line-height:1.4;cursor:pointer}
+.ia-sug button:hover,.ia-sug button:focus-visible{border-color:#4c9aff;outline:none}
+.ia-m{border-radius:10px;padding:9px 12px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13.5px}
+.ia-m.u{align-self:flex-end;background:#1d4a85;max-width:88%}
+.ia-m.a{background:#112546;border:1px solid #24406b}
+.ia-m.a.erro{border-color:#8a6a2a;color:#fbe3b0}
+.ia-m .rod{display:block;margin-top:6px;font-size:11.5px;color:#9fb2cf;white-space:normal}
+.ia-form{border-top:1px solid #24406b;padding:10px 16px 14px;display:flex;flex-direction:column;gap:8px}
+.ia-form textarea{width:100%;min-height:64px;max-height:160px;resize:vertical;background:#0b1a33;color:#e8eef8;border:1px solid #2d4f80;border-radius:8px;padding:8px 10px;font:inherit;font-size:16px;line-height:1.4}
+.ia-form textarea:focus{outline:2px solid #4c9aff;outline-offset:0}
+.ia-acoes{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ia-acoes button{min-height:40px;border-radius:8px;padding:0 14px;font:inherit;font-size:13.5px;cursor:pointer;border:1px solid #2d4f80;background:transparent;color:#e8eef8}
+.ia-acoes button.prim{background:#4c9aff;border-color:#4c9aff;color:#06122a;font-weight:600}
+.ia-acoes button:disabled{opacity:.45;cursor:not-allowed}
+.ia-acoes .dica{font-size:11.5px;color:#9fb2cf;margin-left:auto}
+.ia-fab{display:none}
+@media (max-width:1100px){
+  .v2{grid-template-columns:minmax(0,1fr)}
+  .ia{position:static;height:auto;min-height:560px;max-height:none;border-left:0;border-top:1px solid #24406b}
+  .ia-msgs{max-height:70vh}
+  .ia-fab{display:block;position:fixed;right:14px;bottom:14px;z-index:20;background:#4c9aff;color:#06122a;border:0;border-radius:999px;padding:12px 16px;font:600 14px var(--font-anthropic-sans);box-shadow:0 6px 18px rgba(0,0,0,.45);cursor:pointer}
+}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="dash_v2.js"></script>
+</head>
+<body>
+<div class="v2">
+<main class="v2-main">
+<div class="anp" data-read lang="pt-BR">
+<header class="anp-head" id="cabecalho">
+  <div>
+    <h1>Mercado brasileiro de combustíveis</h1>
+    <p class="sub">Preços ao consumidor e volume vendido a postos revendedores · out/2021–out/2026 · Fonte: ANP</p>
+    <p class="ia-guia" id="analisar-com-ia"><strong>Assistente de IA integrado:</strong> pergunte na área "Assistente de IA" ou use o botão "Perguntar à IA" em cada bloco. O assistente considera os filtros ativos, usa as mesmas tabelas e cálculos deste painel e segue as regras de "Sobre os dados". Para usar a IA é preciso estar conectado a uma conta Claude.</p>
+    <span class="versao">Versão 2 · assistente de IA integrado</span>
+  </div>
+  <details class="anp-sobre" id="sobre-os-dados">
+    <summary>Sobre os dados</summary>
+    <div class="corpo">
+      <dl>
+        <dt>Preço médio</dt>
+        <dd>Média simples dos preços de venda registrados pela ANP no Levantamento de Preços de Combustíveis (LPC), em R$/litro. Em um período com vários semestres, é a média de todos os registros do período (média dos semestres ponderada pelo número de registros). Representa os postos pesquisados, não todos os postos. Cada registro pesa igual: UFs e meses com mais coleta pesam mais, e meses com cobertura reduzida pesam menos.</dd>
+        <dt>Variação semestral</dt>
+        <dd>Compara o último semestre completo do período selecionado com o semestre completo imediatamente anterior, também dentro da seleção, usando só os municípios pesquisados nos dois semestres. Sem dois semestres completos consecutivos, aparece "Variação não comparável". Com menos de 3 municípios comuns, a variação recebe aviso de baixa comparabilidade. Por usar só municípios comuns, a variação pode não coincidir com a diferença entre os preços médios dos dois semestres.</dd>
+        <dt>Postos e municípios pesquisados</dt>
+        <dd>Contagem do último semestre do período selecionado. Quando esse semestre é parcial, aparece "(parcial)": a contagem é menor por cobrir menos meses, não por redução da pesquisa ou do mercado.</dd>
+        <dt>UF de maior e de menor preço</dt>
+        <dd>Compara as 27 UFs pelo preço médio do período, arredondado a 2 casas. UFs com o mesmo preço exibido dividem a posição (1, 2, 2, 4) e todas são listadas.</dd>
+        <dt>Cobertura reduzida</dt>
+        <dd>Mês em que o número de postos ou de municípios pesquisados ficou abaixo de 90% da mediana daquela UF e combustível (no Brasil, do combustível), considerando os meses com coleta. Os dados desses meses são mantidos. No mapa, a UF recebe contorno pontilhado quando mais da metade dos meses do período tem cobertura reduzida.</dd>
+        <dt>Volume</dt>
+        <dd>Volume vendido a postos revendedores (segmento "Posto Revendedor"), Gasolina C e Etanol hidratado, em litros. Fonte: ANP, vendas de combustíveis por segmento. O diesel fica fora porque a fonte não separa o diesel rodoviário vendido a postos; o GNV não faz parte desta versão. Vendas sem UF identificada ("NI") não são atribuídas a nenhum estado.</dd>
+        <dt>Semestres parciais</dt>
+        <dd>2S2021 tem 3 meses (out–dez/2021) e 2S2026 tem 4 meses (jul–out/2026). A variação de 1S2022 não é comparável, porque o semestre anterior é parcial.</dd>
+        <dt>Tabelas usadas</dt>
+        <dd>preco_semestral_brasil, preco_semestral_uf, cobertura_mensal_brasil, cobertura_mensal_uf, volume_revenda_semestral_brasil e volume_revenda_semestral_uf, todas as tabelas finais aprovadas do projeto, sem reprocessamento; malha das UFs do IBGE para o mapa.</dd>
+        <dt>Regras para as análises com IA</dt>
+        <dd>As respostas usam apenas os dados e cálculos deste painel. Informam sempre o combustível, a UF ou Brasil e o período ou os semestres considerados. Não completam, estimam ou substituem valores ausentes ("sem coleta" não é zero). Sinalizam semestres parciais, meses com cobertura reduzida e variações não comparáveis ou de baixa comparabilidade. Não calculam correlação nem relação entre preço e volume. Não atribuem a estados as vendas sem UF identificada ("NI"). Saldos negativos de volume são saldo líquido registrado na fonte, de causa não confirmada. Hipóteses sobre causas de variações são apresentadas como hipóteses, não como conclusão dos dados.</dd>
+      </dl>
+    </div>
+  </details>
+</header>
+
+<div class="anp-filtros" id="filtros" role="group" aria-label="Filtros">
+  <label>Combustível
+    <select class="anp-sel" id="f-produto">
+      <option>Gasolina comum</option>
+      <option>Gasolina aditivada</option>
+      <option>Etanol hidratado</option>
+      <option>Diesel S10</option>
+      <option>Diesel S500</option>
+    </select>
+  </label>
+  <label>De
+    <select class="anp-sel" id="f-ini">
+      <option value="2S2021">2S2021 (parcial)</option><option>1S2022</option><option>2S2022</option><option>1S2023</option><option>2S2023</option><option>1S2024</option><option>2S2024</option><option>1S2025</option><option>2S2025</option><option>1S2026</option><option value="2S2026">2S2026 (parcial)</option>
+    </select>
+  </label>
+  <label>Até
+    <select class="anp-sel" id="f-fim">
+      <option value="2S2021">2S2021 (parcial)</option><option>1S2022</option><option>2S2022</option><option>1S2023</option><option>2S2023</option><option>1S2024</option><option>2S2024</option><option>1S2025</option><option>2S2025</option><option>1S2026</option><option value="2S2026">2S2026 (parcial)</option>
+    </select>
+  </label>
+  <label>UF
+    <select class="anp-sel" id="f-uf">
+      <option value="">Brasil</option>
+      <option value="AC">Acre</option><option value="AL">Alagoas</option><option value="AP">Amapá</option><option value="AM">Amazonas</option><option value="BA">Bahia</option><option value="CE">Ceará</option><option value="DF">Distrito Federal</option><option value="ES">Espírito Santo</option><option value="GO">Goiás</option><option value="MA">Maranhão</option><option value="MT">Mato Grosso</option><option value="MS">Mato Grosso do Sul</option><option value="MG">Minas Gerais</option><option value="PA">Pará</option><option value="PB">Paraíba</option><option value="PR">Paraná</option><option value="PE">Pernambuco</option><option value="PI">Piauí</option><option value="RJ">Rio de Janeiro</option><option value="RN">Rio Grande do Norte</option><option value="RS">Rio Grande do Sul</option><option value="RO">Rondônia</option><option value="RR">Roraima</option><option value="SC">Santa Catarina</option><option value="SP">São Paulo</option><option value="SE">Sergipe</option><option value="TO">Tocantins</option>
+    </select>
+  </label>
+  <button type="button" class="anp-btn" id="f-restaurar">Restaurar filtros</button>
+  <div class="anp-chip" id="chip-uf" hidden>UF selecionada: <b data-draw="chip_uf">—</b> <button type="button" class="anp-btn" id="f-brasil">Voltar para Brasil</button></div>
+</div>
+
+<div class="anp-banner" id="alerta-nacional" role="note" hidden>
+  <strong>Cobertura nacional reduzida</strong> em <span data-draw="ban_n" data-source="criticos">—</span> do período selecionado para <span data-draw="ban_prod">—</span>: <span data-draw="ban_meses" data-source="criticos">—</span>. Os valores desses meses são exibidos sem alteração; a amostra da ANP foi menor que o habitual.
+</div>
+
+<section class="anp-kpis" id="kpis">
+  <div class="card" id="kpi-preco">
+    <h3>Preço médio</h3>
+    <div class="big dash-skeleton" data-draw="kpi_preco" data-source="kpi" data-field="preco_medio" data-row="0">—</div>
+    <p class="cap" data-draw="kpi_preco_cap">—</p>
+  </div>
+  <div class="card" id="kpi-variacao">
+    <h3>Variação semestral (municípios comuns)</h3>
+    <div class="big dash-skeleton" data-draw="kpi_var" data-source="kpi" data-field="variacao_pct" data-row="0">—</div>
+    <p class="cap" data-draw="kpi_var_cap">—</p>
+    <p class="aviso" data-draw="kpi_var_aviso"></p>
+  </div>
+  <div class="card" id="kpi-maior">
+    <h3>UF de maior preço</h3>
+    <div class="big dash-skeleton" data-draw="kpi_maior_uf" data-source="extremos" data-field="ufs" data-where="tipo=maior">—</div>
+    <p class="cap"><span data-draw="kpi_maior_valor" data-source="extremos" data-field="preco" data-where="tipo=maior">—</span> · comparação entre as 27 UFs</p>
+    <p class="cap" data-draw="kpi_pos" data-source="ufs"></p>
+  </div>
+  <div class="card" id="kpi-menor">
+    <h3>UF de menor preço</h3>
+    <div class="big dash-skeleton" data-draw="kpi_menor_uf" data-source="extremos" data-field="ufs" data-where="tipo=menor">—</div>
+    <p class="cap"><span data-draw="kpi_menor_valor" data-source="extremos" data-field="preco" data-where="tipo=menor">—</span> · comparação entre as 27 UFs</p>
+  </div>
+</section>
+<p class="amostra" id="amostra">Amostra de <span data-draw="am_sem">—</span>: <span data-draw="am_postos" data-source="kpi" data-field="postos" data-row="0">—</span> postos · <span data-draw="am_mun" data-source="kpi" data-field="municipios" data-row="0">—</span> municípios pesquisados. Média simples dos postos pesquisados pela ANP; não representa todos os postos.</p>
+
+<section class="anp-geo" id="mapa-ranking">
+  <div class="card" id="mapa">
+    <h2>Preço médio por UF</h2>
+    <p class="cap" data-draw="mapa_cap">—</p>
+    <div class="map-box dash-skeleton" data-draw="mapa" data-source="ufs malha"></div>
+    <p class="nota">Contorno pontilhado: mais da metade dos meses do período com cobertura reduzida na UF (os dados não são alterados). Hachurado: sem coleta no período. Clique em uma UF para filtrar; clique de novo para voltar ao Brasil.</p>
+  </div>
+  <div class="card" id="ranking">
+    <h2>Ranking das UFs</h2>
+    <p class="cap">Do maior para o menor preço médio do período. Preços iguais com 2 casas dividem a posição.</p>
+    <div class="rank-box dash-skeleton" data-draw="ranking" data-source="ufs"></div>
+  </div>
+</section>
+
+<section class="card bloco" id="evolucao-precos">
+  <h2>Evolução dos preços por semestre</h2>
+  <p class="cap" data-draw="precos_cap">—</p>
+  <div class="toggles" role="group" aria-label="Combustíveis exibidos no gráfico">
+    <label><input type="checkbox" class="anp-toggle" value="Gasolina comum" checked><span class="sw" style="background:#4c9aff"></span>Gasolina comum</label>
+    <label><input type="checkbox" class="anp-toggle" value="Gasolina aditivada" checked><span class="sw" style="background:#b197fc"></span>Gasolina aditivada</label>
+    <label><input type="checkbox" class="anp-toggle" value="Etanol hidratado" checked><span class="sw" style="background:#3ddc97"></span>Etanol hidratado</label>
+    <label><input type="checkbox" class="anp-toggle" value="Diesel S10" checked><span class="sw" style="background:#ffc247"></span>Diesel S10</label>
+    <label><input type="checkbox" class="anp-toggle" value="Diesel S500" checked><span class="sw" style="background:#ff7b72"></span>Diesel S500</label>
+  </div>
+  <div class="chart dash-skeleton" data-draw="precos" data-source="preco_sem_br preco_sem_uf criticos"></div>
+  <p class="nota">Linha mais forte: combustível selecionado no filtro. Faixas âmbar: semestres com cobertura nacional reduzida para o combustível selecionado. Pontos vazados e trechos tracejados: semestres parciais (2S2021 com 3 meses; 2S2026 com 4 meses). R$/litro, média simples dos registros.</p>
+</section>
+
+<section class="card bloco" id="evolucao-volume">
+  <h2>Volume vendido a postos revendedores</h2>
+  <p class="cap" data-draw="vol_cap">—</p>
+  <div class="diesel" id="aviso-diesel" hidden>Volume de diesel não disponível no indicador principal (a fonte oficial não separa o diesel rodoviário vendido a postos).</div>
+  <div class="leg">
+    <span><span class="sw" style="background:#4c9aff;height:10px;width:12px"></span>Gasolina C (inclui comum, aditivada e premium)</span>
+    <span><span class="sw" style="background:#3ddc97;height:10px;width:12px"></span>Etanol hidratado</span>
+    <span style="color:#9fb2cf"><span class="sw hat"></span>Semestre parcial</span>
+  </div>
+  <div class="chart dash-skeleton" data-draw="volume" data-source="vol_sem_br vol_sem_uf"></div>
+  <p class="nota">Volume vendido a postos revendedores — Gasolina C e Etanol hidratado. Fonte: ANP, vendas de combustíveis por segmento. Gráfico separado do de preços; o painel não relaciona preço e volume.</p>
+</section>
+
+<footer class="anp-foot" id="rodape">
+  <p>Fontes: ANP — Levantamento de Preços de Combustíveis (LPC) e Vendas de combustíveis por segmento; IBGE — malha das unidades da federação. Dados até <span data-draw="ref" data-source="cob_br">—</span>.</p>
+  <p>Preço: média simples dos postos pesquisados pela ANP; não representa todos os postos. Avisos de cobertura e de comparabilidade são informativos e não alteram os dados. Saldos negativos de volume registrados na fonte são mantidos (causa não confirmada).</p>
+  <p>Versão 2 do projeto: mesmos dados, cálculos e gráficos da versão 1, com assistente de IA integrado (recurso nativo do Claude, sem API paga). A versão 1, publicada como dashboard do tipo Data com o painel Fontes, continua disponível sem alteração.</p>
+</footer>
+</div>
+</main>
+<aside class="ia" id="assistente" aria-label="Assistente de IA">
+  <div class="ia-topo">
+    <h2>Assistente de IA</h2>
+    <p class="ia-aviso">Para usar a IA, é preciso abrir este painel no Claude conectado a uma conta Claude. As perguntas usam o limite da sua conta; não há custo para o autor do painel. As respostas usam só as tabelas e os cálculos deste painel e podem conter erros: confira os números nos gráficos.</p>
+    <p class="ia-estado" id="ia-estado" role="status">Verificando se a IA está disponível…</p>
+    <p class="ia-ctx" id="ia-contexto">Filtros: —</p>
+    <div class="ia-foco" id="ia-foco" hidden><span id="ia-foco-nome"></span><button type="button" id="ia-foco-limpar" aria-label="Remover o bloco em foco">×</button></div>
+  </div>
+  <div class="ia-msgs" id="ia-mensagens" aria-live="polite">
+    <div class="ia-sug" id="ia-sugestoes">
+      <p>Sugestões de perguntas:</p>
+      <button type="button">O que significa a variação semestral exibida? Quais semestres foram comparados?</button>
+      <button type="button">Qual foi a tendência do preço do etanol no período? Há algum semestre que exige cuidado na leitura?</button>
+      <button type="button">Compare São Paulo e Bahia: posição no ranking e variação do último semestre completo.</button>
+      <button type="button">O volume de etanol caiu no 2S2026? Isso tem relação com a queda do preço?</button>
+    </div>
+  </div>
+  <form class="ia-form" id="ia-form">
+    <label for="ia-pergunta" class="ia-ctx">Sua pergunta</label>
+    <textarea id="ia-pergunta" rows="3" placeholder="Ex.: Quais UFs tiveram cobertura reduzida no período?" disabled></textarea>
+    <div class="ia-acoes">
+      <button type="submit" class="prim" id="ia-enviar" disabled>Enviar</button>
+      <button type="button" id="ia-parar" hidden>Parar</button>
+      <button type="button" id="ia-nova">Nova conversa</button>
+      <span class="dica">Enter envia · Shift+Enter quebra linha</span>
+    </div>
+  </form>
+</aside>
+<button type="button" class="ia-fab" id="ia-fab">Perguntar à IA</button>
+</div>
+<script>
+const lerCSVPontoVirgula = ({answer}) => {
+  const texto = typeof answer === 'string' ? answer : String(answer ?? '');
+  const linhas = texto.replace(/^﻿/, '').split(/\r?\n/).filter((l) => l.trim() !== '');
+  if (!linhas.length) throw new Error('Arquivo vazio');
+  const columns = linhas[0].split(';');
+  const manterTexto = new Set(['uf_codigo_ibge', 'uf_sigla', 'ano_mes', 'semestre', 'mes_inicio', 'mes_fim']);
+  const rows = linhas.slice(1).map((linha) => {
+    const c = linha.split(';');
+    const o = {};
+    columns.forEach((k, i) => {
+      const v = c[i] ?? '';
+      o[k] = v === '' ? null : (!manterTexto.has(k) && /^-?\d+(\.\d+)?$/.test(v) ? Number(v) : v);
+    });
+    return o;
+  });
+  return {columns, rows, truncated: false};
+};
+const descLoader = 'Lê o CSV aprovado (separador ";" e ponto decimal) sem alterar valores; células vazias ficam nulas.';
+dash.loader('preco_sem_br', {description: descLoader, fn: lerCSVPontoVirgula});
+dash.loader('preco_sem_uf', {description: descLoader, fn: lerCSVPontoVirgula});
+dash.loader('cob_br', {description: descLoader, fn: lerCSVPontoVirgula});
+dash.loader('cob_uf', {description: descLoader, fn: lerCSVPontoVirgula});
+dash.loader('vol_sem_br', {description: descLoader, fn: lerCSVPontoVirgula});
+dash.loader('vol_sem_uf', {description: descLoader, fn: lerCSVPontoVirgula});
+
+dash.calc('kpi', {
+  title: 'KPIs de preço do recorte',
+  description: 'Preço médio do período (média dos registros), variação do último semestre completo da seleção sobre o anterior com municípios comuns (D23) e amostra do último semestre da seleção.',
+  inputs: ['preco_sem_br', 'preco_sem_uf'],
+  fn: (precoBrasil, precoUF) => {
+    const p = dash.params();
+    const ord = (s) => { const m = /^([12])S(\d{4})$/.exec(s || ''); return m ? (Number(m[2]) - 2021) * 2 + Number(m[1]) - 1 : null; };
+    let a = ord(p.ini) ?? 1, b = ord(p.fim) ?? 11;
+    if (a > b) [a, b] = [b, a];
+    const base = p.uf ? precoUF.filter((r) => r.uf_sigla === p.uf) : precoBrasil;
+    const sel = base.filter((r) => r.produto === p.produto && r.semestre_ordem >= a && r.semestre_ordem <= b)
+      .sort((x, y) => x.semestre_ordem - y.semestre_ordem);
+    const registros = d3.sum(sel, (r) => r.registros);
+    const completos = sel.filter((r) => r.situacao_semestre === 'Completo');
+    const atual = completos[completos.length - 1] || null;
+    const anterior = atual ? completos.find((r) => r.semestre_ordem === atual.semestre_ordem - 1) || null : null;
+    const comparavel = !!(atual && anterior && atual.situacao_variacao === 'Calculada' && atual.variacao_pct_municipios_comuns != null);
+    const ultimo = sel[sel.length - 1] || null;
+    return [{
+      local: p.uf || 'Brasil',
+      local_nome: p.uf ? (sel[0]?.uf_nome ?? p.uf) : 'Brasil',
+      produto: p.produto,
+      semestres_com_dado: sel.length,
+      registros,
+      preco_medio: registros ? Math.round(d3.sum(sel, (r) => r.preco_medio * r.registros) / registros * 10000) / 10000 : null,
+      semestre_atual: atual?.semestre ?? null,
+      semestre_anterior: anterior?.semestre ?? null,
+      variacao_pct: comparavel ? atual.variacao_pct_municipios_comuns : null,
+      situacao_variacao: comparavel ? 'Calculada' : 'Variação não comparável',
+      municipios_comuns: comparavel ? atual.municipios_comuns : null,
+      aviso_comparabilidade: comparavel ? (atual.aviso_comparabilidade || null) : null,
+      semestre_amostra: ultimo?.semestre ?? null,
+      postos: ultimo?.postos ?? null,
+      municipios: ultimo?.municipios ?? null
+    }];
+  }
+});
+
+dash.calc('ufs', {
+  title: 'Preço e cobertura por UF no recorte',
+  description: 'Para cada UF: preço médio do período (média dos registros), posição no ranking (empates pelo preço com 2 casas), meses com cobertura reduzida no período (D24) e variação do último semestre completo (D23).',
+  inputs: ['preco_sem_uf', 'cob_uf'],
+  fn: (precoUF, coberturaUF) => {
+    const p = dash.params();
+    const ord = (s) => { const m = /^([12])S(\d{4})$/.exec(s || ''); return m ? (Number(m[2]) - 2021) * 2 + Number(m[1]) - 1 : null; };
+    const ordMes = (am) => (Number(am.slice(0, 4)) - 2021) * 2 + (Number(am.slice(5, 7)) <= 6 ? 1 : 2) - 1;
+    let a = ord(p.ini) ?? 1, b = ord(p.fim) ?? 11;
+    if (a > b) [a, b] = [b, a];
+    const cob = d3.group(coberturaUF.filter((r) => r.produto === p.produto && ordMes(r.ano_mes) >= a && ordMes(r.ano_mes) <= b), (r) => r.uf_sigla);
+    const pre = d3.group(precoUF.filter((r) => r.produto === p.produto && r.semestre_ordem >= a && r.semestre_ordem <= b), (r) => r.uf_sigla);
+    const info = new Map();
+    coberturaUF.forEach((r) => { if (!info.has(r.uf_sigla)) info.set(r.uf_sigla, {cod: r.uf_codigo_ibge, nome: r.uf_nome}); });
+    const out = [...info].map(([sigla, u]) => {
+      const s = (pre.get(sigla) || []).slice().sort((x, y) => x.semestre_ordem - y.semestre_ordem);
+      const reg = d3.sum(s, (r) => r.registros);
+      const preco = reg ? d3.sum(s, (r) => r.preco_medio * r.registros) / reg : null;
+      const c = cob.get(sigla) || [];
+      const completos = s.filter((r) => r.situacao_semestre === 'Completo');
+      const atual = completos[completos.length - 1] || null;
+      const anterior = atual ? completos.find((r) => r.semestre_ordem === atual.semestre_ordem - 1) || null : null;
+      const comparavel = !!(atual && anterior && atual.situacao_variacao === 'Calculada' && atual.variacao_pct_municipios_comuns != null);
+      return {
+        uf_sigla: sigla, uf_codigo_ibge: u.cod, uf_nome: u.nome,
+        preco_medio: preco == null ? null : Math.round(preco * 10000) / 10000,
+        preco_exibido: preco == null ? null : Math.round(preco * 100) / 100,
+        registros: reg, posicao: null, ufs_com_dado: null,
+        meses_periodo: c.length,
+        meses_cobertura_reduzida: c.filter((r) => r.alerta_cobertura === 'Cobertura reduzida').length,
+        meses_sem_coleta: c.filter((r) => r.alerta_cobertura === 'Sem coleta no mês').length,
+        marcador_cobertura: false,
+        semestre_variacao: comparavel ? `${atual.semestre} × ${anterior.semestre}` : null,
+        variacao_pct: comparavel ? atual.variacao_pct_municipios_comuns : null,
+        aviso_comparabilidade: comparavel ? (atual.aviso_comparabilidade || null) : null
+      };
+    });
+    const comDado = out.filter((o) => o.preco_exibido != null);
+    out.forEach((o) => {
+      o.marcador_cobertura = o.meses_periodo > 0 && o.meses_cobertura_reduzida > o.meses_periodo / 2;
+      o.ufs_com_dado = comDado.length;
+      if (o.preco_exibido != null) o.posicao = 1 + comDado.filter((x) => x.preco_exibido > o.preco_exibido + 1e-9).length;
+    });
+    return out.sort((x, y) => (x.posicao ?? 99) - (y.posicao ?? 99) || x.uf_sigla.localeCompare(y.uf_sigla));
+  }
+});
+
+dash.calc('extremos', {
+  title: 'UFs de maior e menor preço',
+  description: 'UFs com o maior e o menor preço médio do período, comparando o preço com 2 casas; todas as UFs empatadas são listadas (D25).',
+  inputs: ['ufs'],
+  fn: (ufs) => {
+    const v = (ufs || []).filter((u) => u.preco_exibido != null);
+    if (!v.length) return [];
+    const lista = (x) => v.filter((u) => Math.abs(u.preco_exibido - x) < 1e-9).map((u) => u.uf_sigla).sort();
+    const mx = d3.max(v, (u) => u.preco_exibido), mn = d3.min(v, (u) => u.preco_exibido);
+    return [
+      {tipo: 'maior', ufs: lista(mx).join(', '), quantidade: lista(mx).length, preco: mx},
+      {tipo: 'menor', ufs: lista(mn).join(', '), quantidade: lista(mn).length, preco: mn}
+    ];
+  }
+});
+
+dash.calc('criticos', {
+  title: 'Meses com cobertura nacional reduzida',
+  description: 'Meses do período selecionado em que a cobertura nacional do combustível selecionado não foi normal (D21).',
+  inputs: ['cob_br'],
+  fn: (coberturaBrasil) => {
+    const p = dash.params();
+    const ord = (s) => { const m = /^([12])S(\d{4})$/.exec(s || ''); return m ? (Number(m[2]) - 2021) * 2 + Number(m[1]) - 1 : null; };
+    const ordMes = (am) => (Number(am.slice(0, 4)) - 2021) * 2 + (Number(am.slice(5, 7)) <= 6 ? 1 : 2) - 1;
+    let a = ord(p.ini) ?? 1, b = ord(p.fim) ?? 11;
+    if (a > b) [a, b] = [b, a];
+    return coberturaBrasil
+      .filter((r) => r.produto === p.produto && r.alerta_cobertura !== 'Normal' && ordMes(r.ano_mes) >= a && ordMes(r.ano_mes) <= b)
+      .map((r) => ({ano_mes: r.ano_mes, semestre_ordem: ordMes(r.ano_mes), alerta_cobertura: r.alerta_cobertura, postos: r.postos, municipios: r.municipios}))
+      .sort((x, y) => x.ano_mes.localeCompare(y.ano_mes));
+  }
+});
+</script>
+
+<script>
+(() => {
+  const L = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['R$ ', '']});
+  const MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  const ord = (s) => { const m = /^([12])S(\d{4})$/.exec(s || ''); return m ? (Number(m[2]) - 2021) * 2 + Number(m[1]) - 1 : null; };
+  const A = window.ANP = {
+    cor: {'Gasolina comum': '#4c9aff', 'Gasolina aditivada': '#b197fc', 'Etanol hidratado': '#3ddc97', 'Diesel S10': '#ffc247', 'Diesel S500': '#ff7b72', 'Gasolina C': '#4c9aff'},
+    produtos: ['Gasolina comum', 'Gasolina aditivada', 'Etanol hidratado', 'Diesel S10', 'Diesel S500'],
+    rs: (v) => v == null ? '—' : L.format('$,.2f')(v),
+    pct: (v) => v == null ? '—' : (v > 0 ? '+' : '') + L.format(',.1f')(v) + '%',
+    int: (v) => v == null ? '—' : L.format(',.0f')(v),
+    dec: (v, d) => v == null ? '—' : L.format(`,.${d}f`)(v),
+    ord,
+    nomeSem: (o) => { const n = o + 1; return `${n % 2 === 0 ? 2 : 1}S${2021 + Math.floor((n - 1) / 2)}`; },
+    semCurto: (o) => { const s = A.nomeSem(o); return s.slice(0, 2) + s.slice(4); },
+    mes: (am) => `${MES[Number(am.slice(5, 7)) - 1]}/${am.slice(0, 4)}`,
+    faixa: () => { const p = dash.params(); let a = ord(p.ini) ?? 1, b = ord(p.fim) ?? 11; if (a > b) [a, b] = [b, a]; return [a, b]; },
+    periodo: () => { const [a, b] = A.faixa(); return a === b ? A.nomeSem(a) : `${A.nomeSem(a)}–${A.nomeSem(b)}`; },
+    faixasMeses: (lista) => {
+      const idx = (am) => Number(am.slice(0, 4)) * 12 + Number(am.slice(5, 7)) - 1;
+      const grupos = [];
+      lista.forEach((am) => { const g = grupos[grupos.length - 1]; if (g && idx(am) === idx(g[g.length - 1]) + 1) g.push(am); else grupos.push([am]); });
+      return grupos.map((g) => {
+        if (g.length === 1) return A.mes(g[0]);
+        const i = g[0], f = g[g.length - 1];
+        return i.slice(0, 4) === f.slice(0, 4) ? `${MES[Number(i.slice(5, 7)) - 1]}–${A.mes(f)}` : `${A.mes(i)}–${A.mes(f)}`;
+      }).join('; ');
+    },
+    estado: (...ids) => {
+      const ds = ids.map((id) => dash.data(id));
+      if (ds.some((d) => d.status === 'error' || d.status === 'missing')) return 'error';
+      if (ds.some((d) => d.status !== 'ok')) return 'loading';
+      return 'ok';
+    },
+    vazio: (el, st, oque) => {
+      el.replaceChildren();
+      el.classList.toggle('dash-skeleton', st === 'loading');
+      if (st === 'error') { const p = document.createElement('p'); p.className = 'msg'; p.textContent = `Não foi possível carregar ${oque}.`; el.append(p); }
+    },
+    msg: (el, txt) => { el.replaceChildren(); el.classList.remove('dash-skeleton'); const p = document.createElement('p'); p.className = 'msg'; p.textContent = txt; el.append(p); },
+    tip: (tipEl, linhas) => {
+      tipEl.replaceChildren(...linhas.filter(Boolean).map(([cls, txt]) => { const d = document.createElement('div'); if (cls) d.className = cls; d.textContent = txt; return d; }));
+    },
+    posTip: (tipEl, el, ev) => {
+      const [px, py] = d3.pointer(ev, el);
+      const w = tipEl.offsetWidth, h = tipEl.offsetHeight, W = el.clientWidth;
+      let x = px + 14; if (x + w > W) x = Math.max(0, px - w - 14);
+      let y = py - h / 2; y = Math.max(0, Math.min(y, el.clientHeight - h));
+      tipEl.style.left = `${x}px`; tipEl.style.top = `${y}px`;
+    },
+    visiveis: () => {
+      const cx = [...document.querySelectorAll('input.anp-toggle')];
+      return cx.length ? cx.filter((c) => c.checked).map((c) => c.value) : A.produtos.slice();
+    },
+    geo: (fc) => {
+      if (A._geoIn === fc) return A._geoOut;
+      const out = JSON.parse(JSON.stringify(fc));
+      const inv = (rings) => rings.map((r) => r.slice().reverse());
+      out.features.forEach((f) => {
+        if (d3.geoArea(f) > 2 * Math.PI) {
+          const g = f.geometry;
+          if (g.type === 'Polygon') g.coordinates = inv(g.coordinates);
+          else if (g.type === 'MultiPolygon') g.coordinates = g.coordinates.map(inv);
+        }
+      });
+      A._geoIn = fc; A._geoOut = out;
+      return out;
+    },
+    escala: (ufs) => {
+      const ext = d3.extent(ufs.filter((u) => u.preco_medio != null), (u) => u.preco_medio);
+      const dom = ext[0] == null ? [0, 1] : (ext[0] === ext[1] ? [ext[0] - 0.01, ext[1] + 0.01] : ext);
+      return d3.scaleSequential(d3.interpolateRgb('#1d3b66', '#7cc4ff')).domain(dom);
+    }
+  };
+})();
+</script>
+
+<script>
+(() => {
+  const set = (obj) => dash.setParams(obj);
+  const sel = (id) => document.querySelectorAll(`#${id}`);
+  sel('f-produto').forEach((s) => s.addEventListener('change', () => set({produto: s.value})));
+  sel('f-uf').forEach((s) => s.addEventListener('change', () => set({uf: s.value})));
+  sel('f-ini').forEach((s) => s.addEventListener('change', () => {
+    const p = dash.params();
+    set(ANP.ord(s.value) > ANP.ord(p.fim) ? {ini: s.value, fim: s.value} : {ini: s.value});
+  }));
+  sel('f-fim').forEach((s) => s.addEventListener('change', () => {
+    const p = dash.params();
+    set(ANP.ord(s.value) < ANP.ord(p.ini) ? {ini: s.value, fim: s.value} : {fim: s.value});
+  }));
+  sel('f-brasil').forEach((b) => b.addEventListener('click', () => set({uf: ''})));
+  sel('f-restaurar').forEach((b) => b.addEventListener('click', () => {
+    dash.resetParams();
+    document.querySelectorAll('input.anp-toggle').forEach((c) => { c.checked = true; });
+    dash.draw('precos');
+  }));
+  document.querySelectorAll('input.anp-toggle').forEach((c) => c.addEventListener('change', () => dash.draw('precos')));
+
+  dash.onData(() => {
+    const p = dash.params();
+    const val = {'f-produto': p.produto, 'f-ini': p.ini, 'f-fim': p.fim, 'f-uf': p.uf || ''};
+    Object.entries(val).forEach(([id, v]) => sel(id).forEach((s) => { if (document.activeElement !== s && v != null) s.value = v; }));
+    sel('chip-uf').forEach((c) => { c.hidden = !p.uf; });
+    sel('aviso-diesel').forEach((d) => { d.hidden = !String(p.produto || '').startsWith('Diesel'); });
+    const c = dash.data('criticos');
+    sel('alerta-nacional').forEach((b) => { b.hidden = !(c.status === 'ok' && c.data.length > 0); });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const k = () => dash.data('kpi');
+  const texto = (nome, ids, f) => dash.draw(nome, (el) => {
+    const st = ANP.estado(...ids);
+    el.classList.toggle('dash-skeleton', st === 'loading');
+    if (st !== 'ok') { el.textContent = st === 'error' ? 'Erro ao carregar' : '—'; return; }
+    el.textContent = f(el);
+  });
+  const nomeUF = () => { const p = dash.params(); if (!p.uf) return 'Brasil'; const s = document.querySelector('#f-uf'); const o = s && [...s.options].find((x) => x.value === p.uf); return o ? o.textContent : p.uf; };
+
+  texto('chip_uf', [], () => nomeUF());
+  texto('ban_prod', [], () => dash.params().produto);
+  texto('ban_n', ['criticos'], () => { const n = dash.data('criticos').data.length; return n === 1 ? '1 mês' : `${n} meses`; });
+  texto('ban_meses', ['criticos'], () => ANP.faixasMeses(dash.data('criticos').data.map((r) => r.ano_mes)));
+
+  texto('kpi_preco', ['kpi'], (el) => { const r = k().data[0]; el.classList.toggle('peq', r?.preco_medio == null); return r?.preco_medio == null ? 'Sem coleta no período' : ANP.rs(r.preco_medio); });
+  texto('kpi_preco_cap', ['kpi'], () => { const r = k().data[0]; return `R$/litro · ${dash.params().produto} · ${nomeUF()} · ${ANP.periodo()}${r?.registros ? ` · ${ANP.int(r.registros)} registros` : ''}`; });
+  texto('kpi_var', ['kpi'], (el) => { const r = k().data[0]; const ok = r && r.variacao_pct != null; el.classList.toggle('peq', !ok); return ok ? ANP.pct(r.variacao_pct) : 'Variação não comparável'; });
+  texto('kpi_var_cap', ['kpi'], () => {
+    const r = k().data[0];
+    if (r && r.variacao_pct != null) return `${r.semestre_atual} × ${r.semestre_anterior} · ${ANP.int(r.municipios_comuns)} municípios comuns`;
+    if (r && r.semestre_atual) return `Último semestre completo da seleção: ${r.semestre_atual}. O semestre anterior não está na seleção ou não é completo.`;
+    return 'A seleção não tem dois semestres completos e consecutivos.';
+  });
+  texto('kpi_var_aviso', ['kpi'], () => k().data[0]?.aviso_comparabilidade || '');
+  const ext = (tipo) => (dash.data('extremos').data || []).find((r) => r.tipo === tipo);
+  texto('kpi_maior_uf', ['extremos'], (el) => { const r = ext('maior'); el.classList.toggle('peq', !r || r.quantidade > 2); return r ? r.ufs : 'Sem coleta no período'; });
+  texto('kpi_menor_uf', ['extremos'], (el) => { const r = ext('menor'); el.classList.toggle('peq', !r || r.quantidade > 2); return r ? r.ufs : 'Sem coleta no período'; });
+  texto('kpi_maior_valor', ['extremos'], () => { const r = ext('maior'); return r ? `${ANP.rs(r.preco)}${r.quantidade > 1 ? ' (empate)' : ''}` : '—'; });
+  texto('kpi_menor_valor', ['extremos'], () => { const r = ext('menor'); return r ? `${ANP.rs(r.preco)}${r.quantidade > 1 ? ' (empate)' : ''}` : '—'; });
+  texto('kpi_pos', ['ufs'], () => {
+    const p = dash.params(); if (!p.uf) return '';
+    const u = dash.data('ufs').data.find((x) => x.uf_sigla === p.uf);
+    if (!u || u.posicao == null) return `${p.uf}: sem coleta no período`;
+    const emp = dash.data('ufs').data.filter((x) => x.posicao === u.posicao).length > 1;
+    return `${p.uf} está em ${u.posicao}º de ${u.ufs_com_dado}${emp ? ' (empatada)' : ''}`;
+  });
+  texto('am_sem', ['kpi', 'preco_sem_br'], () => {
+    const s = k().data[0]?.semestre_amostra;
+    if (!s) return 'sem coleta';
+    const r = dash.data('preco_sem_br').data.find((x) => x.semestre === s);
+    return r && r.situacao_semestre !== 'Completo' ? `${s} (parcial)` : s;
+  });
+  texto('am_postos', ['kpi'], () => ANP.int(k().data[0]?.postos));
+  texto('am_mun', ['kpi'], () => ANP.int(k().data[0]?.municipios));
+  texto('mapa_cap', [], () => `${dash.params().produto} · ${ANP.periodo()} · R$/litro, média dos registros do período`);
+  texto('precos_cap', [], () => `${nomeUF()} · ${ANP.periodo()} · R$/litro`);
+  texto('vol_cap', [], () => `${nomeUF()} · ${ANP.periodo()}`);
+  texto('ref', ['cob_br'], () => { const m = d3.max(dash.data('cob_br').data, (r) => r.ano_mes); return m ? ANP.mes(m) : '—'; });
+})();
+</script>
+
+<script>
+dash.draw('mapa', (el) => {
+  const st = ANP.estado('ufs', 'malha');
+  if (st !== 'ok') { ANP.vazio(el, st, 'o mapa'); return; }
+  el.classList.remove('dash-skeleton');
+  const p = dash.params();
+  const ufs = dash.data('ufs').data;
+  const geo = ANP.geo(dash.data('malha').data);
+  const porCod = new Map(ufs.map((u) => [String(u.uf_codigo_ibge), u]));
+  const daFeature = (f) => porCod.get(String(f.properties.codarea));
+  const W = Math.max(260, el.clientWidth), H = Math.round(Math.max(280, Math.min(560, W * 0.92)));
+  const proj = d3.geoMercator().fitExtent([[6, 6], [W - 6, H - 6]], geo);
+  const path = d3.geoPath(proj);
+  const cor = ANP.escala(ufs);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', `Mapa do Brasil com o preço médio de ${p.produto} por UF em ${ANP.periodo()}`);
+  svg.append('defs').append('pattern').attr('id', 'anp-hachura').attr('width', 6).attr('height', 6).attr('patternUnits', 'userSpaceOnUse').attr('patternTransform', 'rotate(45)')
+    .call((pt) => { pt.append('rect').attr('width', 6).attr('height', 6).attr('fill', '#0f2140'); pt.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 6).attr('stroke', '#4a6a96').attr('stroke-width', 2); });
+  const tip = d3.select(el).append('div').attr('class', 'tip').style('display', 'none');
+  const mostrar = (ev, f) => {
+    const u = daFeature(f); if (!u) return;
+    const linhas = [['t', `${u.uf_nome} (${u.uf_sigla})`]];
+    if (u.preco_medio == null) linhas.push(['w', 'Sem coleta no período']);
+    else linhas.push(['', `Preço médio: ${ANP.rs(u.preco_medio)} · ${u.posicao}º de ${u.ufs_com_dado}`]);
+    linhas.push([u.marcador_cobertura ? 'w' : 'm', `${u.meses_cobertura_reduzida} de ${u.meses_periodo} meses com cobertura reduzida`]);
+    if (u.meses_sem_coleta) linhas.push(['w', `${u.meses_sem_coleta} ${u.meses_sem_coleta === 1 ? 'mês' : 'meses'} sem coleta no mês`]);
+    linhas.push(['m', u.variacao_pct != null ? `Variação ${u.semestre_variacao}: ${ANP.pct(u.variacao_pct)}` : 'Variação não comparável']);
+    if (u.aviso_comparabilidade) linhas.push(['w', u.aviso_comparabilidade]);
+    tip.style('display', null); ANP.tip(tip.node(), linhas); ANP.posTip(tip.node(), el, ev);
+  };
+  svg.append('g').selectAll('path').data(geo.features).join('path')
+    .attr('d', path)
+    .attr('fill', (f) => { const u = daFeature(f); return u && u.preco_medio != null ? cor(u.preco_medio) : 'url(#anp-hachura)'; })
+    .attr('stroke', '#0b1a33').attr('stroke-width', 0.8).style('cursor', 'pointer')
+    .on('mousemove', mostrar)
+    .on('mouseleave', () => tip.style('display', 'none'))
+    .on('click', (ev, f) => { const u = daFeature(f); if (u) dash.setParams({uf: p.uf === u.uf_sigla ? '' : u.uf_sigla}); });
+  svg.append('g').attr('pointer-events', 'none').selectAll('path').data(geo.features.filter((f) => daFeature(f)?.marcador_cobertura)).join('path')
+    .attr('d', path).attr('fill', 'none').attr('stroke', '#f5b84a').attr('stroke-width', 1.4).attr('stroke-dasharray', '3 2.5');
+  if (p.uf) {
+    svg.append('g').attr('pointer-events', 'none').selectAll('path').data(geo.features.filter((f) => daFeature(f)?.uf_sigla === p.uf)).join('path')
+      .attr('d', path).attr('fill', 'none').attr('stroke', '#ffffff').attr('stroke-width', 2.4);
+  }
+  const dom = cor.domain();
+  const leg = d3.select(el).append('div').attr('class', 'maplegend');
+  leg.append('span').text(ANP.rs(dom[0]));
+  leg.append('span').attr('class', 'grad');
+  leg.append('span').text(ANP.rs(dom[1]));
+  const marcadas = ufs.filter((u) => u.marcador_cobertura).length;
+  leg.append('span').text(`· ${marcadas} ${marcadas === 1 ? 'UF' : 'UFs'} com contorno de cobertura`);
+});
+
+dash.draw('ranking', (el) => {
+  const st = ANP.estado('ufs');
+  if (st !== 'ok') { ANP.vazio(el, st, 'o ranking'); return; }
+  el.classList.remove('dash-skeleton');
+  const p = dash.params();
+  const ufs = dash.data('ufs').data;
+  const cor = ANP.escala(ufs);
+  const W = Math.max(240, el.clientWidth), rowH = 19, H = ufs.length * rowH + 6;
+  const ml = 58, mr = 62;
+  const x = d3.scaleLinear().domain([0, d3.max(ufs, (u) => u.preco_medio) || 1]).range([ml, W - mr]);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', `Ranking das UFs pelo preço médio de ${p.produto} em ${ANP.periodo()}`);
+  const g = svg.selectAll('g').data(ufs).join('g').attr('transform', (u, i) => `translate(0,${i * rowH + 3})`)
+    .style('cursor', 'pointer').on('click', (ev, u) => dash.setParams({uf: p.uf === u.uf_sigla ? '' : u.uf_sigla}));
+  g.append('text').attr('x', 0).attr('y', rowH / 2 + 4).text((u) => u.posicao == null ? '—' : `${u.posicao}º`);
+  g.append('text').attr('x', 26).attr('y', rowH / 2 + 4).attr('class', (u) => u.uf_sigla === p.uf ? 'val' : null)
+    .style('font-weight', (u) => u.uf_sigla === p.uf ? 700 : null).text((u) => u.uf_sigla);
+  g.append('rect').attr('x', ml).attr('y', 3).attr('height', rowH - 6).attr('rx', 2)
+    .attr('width', (u) => u.preco_medio == null ? 0 : Math.max(1, x(u.preco_medio) - ml))
+    .attr('fill', (u) => u.preco_medio == null ? 'none' : cor(u.preco_medio))
+    .attr('stroke', (u) => u.uf_sigla === p.uf ? '#ffffff' : (u.marcador_cobertura ? '#f5b84a' : 'none'))
+    .attr('stroke-width', (u) => u.uf_sigla === p.uf ? 2 : 1.2)
+    .attr('stroke-dasharray', (u) => u.uf_sigla !== p.uf && u.marcador_cobertura ? '3 2.5' : null);
+  g.append('text').attr('class', 'val').attr('y', rowH / 2 + 4)
+    .attr('x', (u) => u.preco_medio == null ? ml : x(u.preco_medio) + 5)
+    .text((u) => u.preco_medio == null ? 'sem coleta no período' : ANP.rs(u.preco_exibido));
+  g.append('title').text((u) => `${u.uf_nome}: ${u.meses_cobertura_reduzida} de ${u.meses_periodo} meses com cobertura reduzida`);
+});
+
+dash.draw('precos', (el) => {
+  const st = ANP.estado('preco_sem_br', 'preco_sem_uf', 'criticos');
+  if (st !== 'ok') { ANP.vazio(el, st, 'o gráfico de preços'); return; }
+  const p = dash.params();
+  const [a, b] = ANP.faixa();
+  const base = p.uf ? dash.data('preco_sem_uf').data.filter((r) => r.uf_sigla === p.uf) : dash.data('preco_sem_br').data;
+  const rows = base.filter((r) => r.semestre_ordem >= a && r.semestre_ordem <= b);
+  const vis = ANP.visiveis();
+  if (!vis.length) { ANP.msg(el, 'Nenhum combustível marcado para exibição.'); return; }
+  const dados = vis.map((prod) => ({prod, pts: rows.filter((r) => r.produto === prod && r.preco_medio != null).sort((x, y) => x.semestre_ordem - y.semestre_ordem)}));
+  const vals = dados.flatMap((d) => d.pts.map((r) => r.preco_medio));
+  if (!vals.length) { ANP.msg(el, 'Sem coleta no período para os combustíveis marcados.'); return; }
+  el.classList.remove('dash-skeleton');
+  const sems = d3.range(a, b + 1);
+  const sit = new Map(rows.map((r) => [r.semestre_ordem, r.situacao_semestre]));
+  const crit = d3.group(dash.data('criticos').data, (r) => r.semestre_ordem);
+  const W = Math.max(280, el.clientWidth), H = 320, m = {t: 12, r: 16, b: 40, l: 66};
+  const x = d3.scalePoint().domain(sems).range([m.l, W - m.r]).padding(0.45);
+  const step = x.step();
+  const [lo, hi] = d3.extent(vals); const pad = Math.max((hi - lo) * 0.1, 0.1);
+  const y = d3.scaleLinear().domain([lo - pad, hi + pad]).nice().range([H - m.b, m.t]);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', `Preço médio por semestre dos combustíveis marcados, ${p.uf || 'Brasil'}, ${ANP.periodo()}`);
+  svg.append('g').selectAll('rect').data(sems.filter((s) => crit.has(s))).join('rect')
+    .attr('x', (s) => x(s) - step / 2).attr('width', step).attr('y', m.t).attr('height', H - m.b - m.t).attr('fill', '#f5b84a').attr('opacity', 0.1);
+  const ya = svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`)
+    .call(d3.axisLeft(y).ticks(5).tickFormat(ANP.rs).tickSize(-(W - m.l - m.r)).tickPadding(8));
+  ya.select('.domain').remove();
+  const cada = step < 42 ? 2 : 1;
+  const xl = svg.append('g');
+  sems.forEach((s, i) => {
+    if (i % cada && i !== sems.length - 1) return;
+    xl.append('text').attr('x', x(s)).attr('y', H - m.b + 17).attr('text-anchor', 'middle').text(ANP.semCurto(s));
+    if (sit.has(s) && sit.get(s) !== 'Completo') xl.append('text').attr('class', 'parc').attr('x', x(s)).attr('y', H - m.b + 30).attr('text-anchor', 'middle').text('parcial');
+  });
+  const ordem = dados.slice().sort((d1, d2) => (d1.prod === p.produto) - (d2.prod === p.produto));
+  ordem.forEach((d) => {
+    const ativo = d.prod === p.produto, c = ANP.cor[d.prod];
+    const g = svg.append('g').attr('opacity', ativo ? 1 : 0.45);
+    for (let i = 1; i < d.pts.length; i++) {
+      const u = d.pts[i - 1], v = d.pts[i];
+      if (v.semestre_ordem - u.semestre_ordem !== 1) continue;
+      const parcial = u.situacao_semestre !== 'Completo' || v.situacao_semestre !== 'Completo';
+      g.append('line').attr('x1', x(u.semestre_ordem)).attr('y1', y(u.preco_medio)).attr('x2', x(v.semestre_ordem)).attr('y2', y(v.preco_medio))
+        .attr('stroke', c).attr('stroke-width', ativo ? 2.6 : 1.5).attr('stroke-dasharray', parcial ? '4 3' : null);
+    }
+    g.selectAll('circle').data(d.pts).join('circle').attr('cx', (r) => x(r.semestre_ordem)).attr('cy', (r) => y(r.preco_medio)).attr('r', ativo ? 4 : 3)
+      .attr('fill', (r) => r.situacao_semestre === 'Completo' ? c : '#0b1a33').attr('stroke', c).attr('stroke-width', 1.6);
+  });
+  const sel = dados.find((d) => d.prod === p.produto);
+  if (sel && sel.pts.length) {
+    const u = sel.pts[sel.pts.length - 1];
+    svg.append('text').attr('class', 'val').attr('x', Math.min(x(u.semestre_ordem), W - m.r)).attr('y', y(u.preco_medio) - 9).attr('text-anchor', 'end').text(ANP.rs(u.preco_medio));
+  }
+  const guia = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).attr('stroke', '#5b7bab').attr('stroke-dasharray', '2 3').style('display', 'none');
+  const tip = d3.select(el).append('div').attr('class', 'tip').style('display', 'none');
+  svg.append('g').selectAll('rect').data(sems).join('rect')
+    .attr('x', (s) => x(s) - step / 2).attr('width', step).attr('y', m.t).attr('height', H - m.b - m.t).attr('fill', 'transparent')
+    .on('mousemove', (ev, s) => {
+      const doSem = rows.filter((r) => r.semestre_ordem === s && vis.includes(r.produto) && r.preco_medio != null).sort((r1, r2) => r2.preco_medio - r1.preco_medio);
+      const situ = sit.get(s);
+      const linhas = [['t', `${ANP.nomeSem(s)}${situ && situ !== 'Completo' ? ` · ${situ}` : ''}`]];
+      if (!doSem.length) linhas.push(['w', 'Sem coleta no período']);
+      doSem.forEach((r) => linhas.push([r.produto === p.produto ? '' : 'm', `${r.produto}: ${ANP.rs(r.preco_medio)}`]));
+      const rp = rows.find((r) => r.semestre_ordem === s && r.produto === p.produto);
+      if (rp) {
+        linhas.push(['m', rp.situacao_variacao === 'Calculada' && rp.variacao_pct_municipios_comuns != null ? `Variação de ${p.produto} sobre o semestre anterior: ${ANP.pct(rp.variacao_pct_municipios_comuns)}` : `${p.produto}: variação não comparável`]);
+        if (rp.aviso_comparabilidade) linhas.push(['w', rp.aviso_comparabilidade]);
+      }
+      const cs = crit.get(s);
+      if (cs) linhas.push(['w', `Cobertura nacional reduzida (${p.produto}): ${ANP.faixasMeses(cs.map((r) => r.ano_mes))}`]);
+      guia.style('display', null).attr('x1', x(s)).attr('x2', x(s));
+      tip.style('display', null); ANP.tip(tip.node(), linhas); ANP.posTip(tip.node(), el, ev);
+    })
+    .on('mouseleave', () => { tip.style('display', 'none'); guia.style('display', 'none'); });
+});
+
+dash.draw('volume', (el) => {
+  const st = ANP.estado('vol_sem_br', 'vol_sem_uf');
+  if (st !== 'ok') { ANP.vazio(el, st, 'o gráfico de volume'); return; }
+  const p = dash.params();
+  const [a, b] = ANP.faixa();
+  const base = p.uf ? dash.data('vol_sem_uf').data.filter((r) => r.uf_sigla === p.uf) : dash.data('vol_sem_br').data;
+  const rows = base.filter((r) => r.semestre_ordem >= a && r.semestre_ordem <= b && r.volume_milhoes_litros != null);
+  if (!rows.length) { ANP.msg(el, 'Sem volume registrado no período.'); return; }
+  el.classList.remove('dash-skeleton');
+  const prods = ['Gasolina C', 'Etanol hidratado'];
+  const destaque = String(p.produto).startsWith('Gasolina') ? 'Gasolina C' : (p.produto === 'Etanol hidratado' ? 'Etanol hidratado' : null);
+  const max = d3.max(rows, (r) => r.volume_milhoes_litros);
+  const bi = max >= 1000;
+  const v = (r) => bi ? r.volume_milhoes_litros / 1000 : r.volume_milhoes_litros;
+  const unidade = bi ? 'bilhões de litros' : 'milhões de litros';
+  const sems = d3.range(a, b + 1);
+  const W = Math.max(280, el.clientWidth), H = 320, m = {t: 22, r: 12, b: 40, l: 56};
+  const x0 = d3.scaleBand().domain(sems).range([m.l, W - m.r]).paddingInner(0.25).paddingOuter(0.1);
+  const x1 = d3.scaleBand().domain(prods).range([0, x0.bandwidth()]).padding(0.08);
+  const y = d3.scaleLinear().domain([Math.min(0, d3.min(rows, v)), d3.max(rows, v)]).nice().range([H - m.b, m.t]);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', `Volume semestral vendido a postos de Gasolina C e Etanol hidratado, ${p.uf || 'Brasil'}, ${ANP.periodo()}, em ${unidade}`);
+  const defs = svg.append('defs');
+  prods.forEach((pr, i) => {
+    const pt = defs.append('pattern').attr('id', `anp-parc-${i}`).attr('width', 5).attr('height', 5).attr('patternUnits', 'userSpaceOnUse').attr('patternTransform', 'rotate(45)');
+    pt.append('rect').attr('width', 5).attr('height', 5).attr('fill', '#0b1a33');
+    pt.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 5).attr('stroke', ANP.cor[pr]).attr('stroke-width', 2.4);
+  });
+  const ya = svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`)
+    .call(d3.axisLeft(y).ticks(5).tickFormat((t) => ANP.dec(t, bi ? 0 : 0)).tickSize(-(W - m.l - m.r)).tickPadding(8));
+  ya.select('.domain').remove();
+  svg.append('text').attr('x', m.l).attr('y', 11).text(unidade);
+  const cada = x0.step() < 42 ? 2 : 1;
+  sems.forEach((s, i) => {
+    if (i % cada && i !== sems.length - 1) return;
+    svg.append('text').attr('x', x0(s) + x0.bandwidth() / 2).attr('y', H - m.b + 17).attr('text-anchor', 'middle').text(ANP.semCurto(s));
+    const r = rows.find((q) => q.semestre_ordem === s);
+    if (r && r.situacao_semestre !== 'Completo') svg.append('text').attr('class', 'parc').attr('x', x0(s) + x0.bandwidth() / 2).attr('y', H - m.b + 30).attr('text-anchor', 'middle').text('parcial');
+  });
+  svg.append('g').selectAll('rect').data(rows.filter((r) => prods.includes(r.produto))).join('rect')
+    .attr('x', (r) => x0(r.semestre_ordem) + x1(r.produto)).attr('width', x1.bandwidth())
+    .attr('y', (r) => y(Math.max(0, v(r)))).attr('height', (r) => Math.abs(y(v(r)) - y(0)))
+    .attr('fill', (r) => r.situacao_semestre === 'Completo' ? ANP.cor[r.produto] : `url(#anp-parc-${prods.indexOf(r.produto)})`)
+    .attr('stroke', (r) => r.situacao_semestre === 'Completo' ? 'none' : ANP.cor[r.produto]).attr('stroke-width', 1)
+    .attr('opacity', (r) => !destaque || r.produto === destaque ? 1 : 0.4);
+  const tip = d3.select(el).append('div').attr('class', 'tip').style('display', 'none');
+  svg.append('g').selectAll('rect').data(sems).join('rect')
+    .attr('x', (s) => x0(s) - (x0.step() - x0.bandwidth()) / 2).attr('width', x0.step()).attr('y', m.t).attr('height', H - m.b - m.t).attr('fill', 'transparent')
+    .on('mousemove', (ev, s) => {
+      const doSem = rows.filter((r) => r.semestre_ordem === s);
+      const linhas = [['t', `${ANP.nomeSem(s)}${doSem[0] && doSem[0].situacao_semestre !== 'Completo' ? ` · ${doSem[0].situacao_semestre}` : ''}`]];
+      if (!doSem.length) linhas.push(['w', 'Sem volume registrado']);
+      prods.forEach((pr) => { const r = doSem.find((q) => q.produto === pr); if (r) linhas.push([!destaque || pr === destaque ? '' : 'm', `${pr}: ${ANP.dec(r.volume_milhoes_litros, 1)} milhões de litros`]); });
+      if (doSem[0] && doSem[0].situacao_semestre !== 'Completo') linhas.push(['w', 'Semestre parcial: não comparar com semestres completos']);
+      tip.style('display', null); ANP.tip(tip.node(), linhas); ANP.posTip(tip.node(), el, ev);
+    })
+    .on('mouseleave', () => tip.style('display', 'none'));
+});
+</script>
+<script src="assistente.js"></script>
+</body>
+</html>

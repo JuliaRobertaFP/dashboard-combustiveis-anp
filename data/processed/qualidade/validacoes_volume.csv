@@ -1,0 +1,31 @@
+id;verificacao;esperado;obtido;status
+V01;Periodo (primeiro mes, ultimo mes, meses distintos);2021-10 | 2026-10 | 61;2021-10 | 2026-10 | 61;OK
+V02;Meses sem lacuna na sequencia;0;0;OK
+V03;Registros mensais (61 meses x 27 UFs x 2 produtos);3294;3294;OK
+V04;Chaves duplicadas (ano_mes, UF, produto);0;0;OK
+V05;UFs distintas;27;27;OK
+V06;Codigos de UF fora da lista IBGE (localidades);0;0;OK
+V07;Codigos de UF sem poligono na malha IBGE;0;0;OK
+V08;Linhas com UF NI ou nula;0;0;OK
+V09;Produtos;Etanol hidratado, Gasolina C;Etanol hidratado, Gasolina C;OK
+V10;Linhas de diesel, GNV ou outros produtos;0;0;OK
+V11;Segmentos;POSTO REVENDEDOR;POSTO REVENDEDOR;OK
+V12;Volumes nulos;0;0;OK
+V13;Volumes iguais a zero;0 (nenhum zero criado);0;OK
+V14;Volumes negativos (mantidos como publicados);informativo;0;INFO
+V15;Negativos sem anotacao ou anotacao sem negativo;0;0;OK
+V16;Celulas da fonte ausentes na tabela final;0;0;OK
+V17;Celulas com valor diferente da fonte (|dif| > 0,0005 m3);0;0;OK
+V18;Total do recorte: tabela final - fonte (m3);0;0;OK
+V19;Conversao milhoes de litros = m3 / 1000 (linhas fora);0;0;OK
+V20;Semestral UF = soma mensal (combinacoes divergentes);0;0;OK
+V21;Semestral Brasil = soma das UFs (combinacoes divergentes);0;0;OK
+V22;Registros semestrais (UF | Brasil);594 | 22;594 | 22;OK
+V23;Meses por semestre (2S2021, 2S2026, demais);3 | 4 | 6;3 | 4 | 6;OK
+V24;Semestres com variacao nao comparavel (Brasil);1S2022, 2S2021, 2S2026;1S2022, 2S2021, 2S2026;OK
+V25;Variacao preenchida em semestre nao comparavel (UF e Brasil);0;0;OK
+V26;Variacao recalculada diverge (Brasil, > 0,0001 p.p.);0;0;OK
+V27;Diferenca em relacao a previa aprovada (celulas);0;0;OK
+V28;Log de negativos por fonte (segmento | SIMP recorte | diesel por tipo);8 | 283 | 1;8 | 283 | 1;OK
+V29;Negativos do log que afetam a tabela final;0;0;OK
+V30;Arquivo-fonte original intacto (SHA-256 = manifesto);AF9C5FCFD1E88FED7D6D0B1F69649C4A8A0D3CFCF3E3346B71382DCA298B40D7;AF9C5FCFD1E88FED7D6D0B1F69649C4A8A0D3CFCF3E3346B71382DCA298B40D7;OK

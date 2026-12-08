@@ -1,0 +1,23 @@
+semestre;semestre_ordem;mes_inicio;mes_fim;meses_previstos;meses_com_dado;ufs;situacao_semestre;produto;volume_m3;volume_milhoes_litros;variacao_pct_semestre_anterior;situacao_variacao
+2S2021;1;2021-10-01;2021-12-01;3;3;27;Parcial (3 meses);Etanol hidratado;3518005.804;3518.005804;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;27;Completo;Etanol hidratado;7524774.233;7524.774233;;Variação não comparável
+2S2022;3;2022-07-01;2022-12-01;6;6;27;Completo;Etanol hidratado;7571544.182;7571.544182;0.6215;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;27;Completo;Etanol hidratado;6818778.729;6818.778729;-9.942;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;27;Completo;Etanol hidratado;9071520.081;9071.520081;33.0373;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;27;Completo;Etanol hidratado;10528879.106;10528.879106;16.0652;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;27;Completo;Etanol hidratado;10843380.314;10843.380314;2.987;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;27;Completo;Etanol hidratado;10427545.495;10427.545495;-3.8349;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;27;Completo;Etanol hidratado;10458737.833;10458.737833;0.2991;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;27;Completo;Etanol hidratado;10236421.535;10236.421535;-2.1257;Calculada
+2S2026;11;2026-07-01;2026-10-01;4;4;27;Parcial (4 meses);Etanol hidratado;8055699.605;8055.699605;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;27;Parcial (3 meses);Gasolina C;11028665.565;11028.665565;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;27;Completo;Gasolina C;19646279.214;19646.279214;;Variação não comparável
+2S2022;3;2022-07-01;2022-12-01;6;6;27;Completo;Gasolina C;23168504.164;23168.504164;17.9282;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;27;Completo;Gasolina C;23021595.746;23021.595746;-0.6341;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;27;Completo;Gasolina C;22770257.835;22770.257835;-1.0917;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;27;Completo;Gasolina C;21288842.872;21288.842872;-6.5059;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;27;Completo;Gasolina C;22887342.252;22887.342252;7.5086;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;27;Completo;Gasolina C;22171105.520;22171.10552;-3.1294;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;27;Completo;Gasolina C;24247923.687;24247.923687;9.3672;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;27;Completo;Gasolina C;23414580.477;23414.580477;-3.4368;Calculada
+2S2026;11;2026-07-01;2026-10-01;4;4;27;Parcial (4 meses);Gasolina C;15804682.886;15804.682886;;Variação não comparável

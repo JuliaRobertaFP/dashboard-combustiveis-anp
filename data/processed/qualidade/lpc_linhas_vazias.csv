@@ -1,0 +1,2 @@
+arquivo_origem;linhas_vazias;primeira_linha;ultima_linha;tratamento
+mensal/2023/precos-diesel-gnv-01.csv;1477;21963;23439;"Linhas com os 16 campos vazios (apenas separadores "";"") no fim do arquivo; sem nenhum dado. Nao carregadas como registro. Original intacto."

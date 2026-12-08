@@ -1,0 +1,37 @@
+id;verificacao;esperado;obtido;status
+P01;Periodo da base (primeira data, ultima data, meses);2021-10 | 2026-10 | 61;2021-10 | 2026-10 | 61;OK
+P02;Conciliacao: lidas - vazias - fora do periodo - GNV - outros = base;0;0;OK
+P03;Base = incluidos + nao incluidos;0;0;OK
+P04;Registros por mes x produto iguais ao perfil inicial (script 03), antes de qualquer exclusao;0;0;OK
+P05;Produtos na base;Diesel S10, Diesel S500, Etanol hidratado, Gasolina aditivada, Gasolina comum;Diesel S10, Diesel S500, Etanol hidratado, Gasolina aditivada, Gasolina comum;OK
+P06;Registros de GNV ou outros produtos na base;0;0;OK
+P07;Unidades dos registros usados;R$ / litro;R$ / litro;OK
+P08;UFs (todas com codigo IBGE e poligono na malha);27 | 0 | 0;27 | 0 | 0;OK
+P09;Cada produto com preco nos 61 meses (Brasil);5 produtos x 61;5 produtos x 61;OK
+P10;Chaves duplicadas nas tabelas agregadas (mes-UF-produto, mes-produto, sem-UF-produto, sem-produto);0 | 0 | 0 | 0;0 | 0 | 0 | 0;OK
+P11;Media mensal Brasil recalculada da base diverge (> 0,0001);0;0;OK
+P12;Media mensal UF recalculada da base diverge (> 0,0001);0;0;OK
+P13;Media semestral Brasil e UF recalculadas divergem (> 0,0001);0 | 0;0 | 0;OK
+P14;Soma de registros: municipio = UF = Brasil (mensal);iguais;iguais;OK
+P15;Precos medios nulos, zero ou negativos nas tabelas;0;0;OK
+P16;Semestres com variacao nao comparavel (Brasil);1S2022, 2S2021, 2S2026;1S2022, 2S2021, 2S2026;OK
+P17;Variacao preenchida em semestre nao comparavel (UF + Brasil);0;0;OK
+P18;Variacao Brasil (municipios comuns) recalculada diverge (> 0,0001 p.p.) ou n. de municipios comuns difere;0;0;OK
+P19;Semestres completos com variacao calculada (Brasil): 8 por produto;40;40;OK
+P20;Municipios comuns maiores que municipios do semestre;0;0;OK
+P21;Combinacoes UF-produto-semestre completas sem municipio comum (informativo);informativo;0;INFO
+P22;Grade de cobertura (UF: 61x27x5 | Brasil: 61x5);8235 | 305;8235 | 305;OK
+P23;Registros na cobertura = registros usados no calculo;iguais;iguais;OK
+P24;Cobertura UF x tabela de preco (combinacoes com registros > 0 sem preco, ou vice-versa);0;0;OK
+P25;"Combinacoes mes-UF-produto sem coleta (informativo; sem preco, nunca zero)";informativo;9;INFO
+P26;"Meses com alerta ""Cobertura reduzida"" (Brasil, qualquer produto)";informativo;2022-10, 2022-11, 2022-12, 2023-01, 2024-07, 2024-08, 2024-09, 2024-10, 2024-11, 2024-12, 2025-06, 2025-07, 2025-08, 2025-09, 2025-10, 2025-11, 2026-01;INFO
+P27;"Combinacoes mes-UF-produto com ""Cobertura reduzida"" (informativo)";informativo;3030;INFO
+P28;Copias identicas excedentes fora do calculo | todas com 1a ocorrencia mantida;14 | 0;14 | 0;OK
+P29;Conflitos de preco no mesmo posto-produto-dia (mantidos no calculo);8 | 8;8 | 8;OK
+P30;Precos atipicos (mantidos no calculo);informativo;1;INFO
+P31;Registros nao incluidos por outro motivo que nao copia identica;0;0;OK
+P33;Aviso de baixa comparabilidade presente exatamente quando variacao calculada com < 3 municipios comuns (UF | Brasil);0 | 0;0 | 0;OK
+P34;Variacoes UF com aviso de baixa comparabilidade (mantidas, informativo);informativo;168;INFO
+P35;Mediana de referencia unica por UF x produto (cobertura UF) e por produto (Brasil);0 | 0;0 | 0;OK
+P36;Mediana de referencia recalculada (meses com coleta) diverge;0;0;OK
+P32;Arquivos originais do LPC intactos (SHA-256 = manifesto);96 arquivos | 0 divergentes;96 arquivos | 0 divergentes;OK

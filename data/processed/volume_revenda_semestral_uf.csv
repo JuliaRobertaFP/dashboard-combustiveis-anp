@@ -1,0 +1,595 @@
+semestre;semestre_ordem;mes_inicio;mes_fim;meses_previstos;meses_com_dado;situacao_semestre;uf_codigo_ibge;uf_sigla;uf_nome;regiao;produto;volume_m3;volume_milhoes_litros;variacao_pct_semestre_anterior;situacao_variacao
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);11;RO;Rondônia;Norte;Etanol hidratado;2248.705;2.248705;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);11;RO;Rondônia;Norte;Gasolina C;116571.700;116.5717;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);12;AC;Acre;Norte;Etanol hidratado;1379.847;1.379847;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);12;AC;Acre;Norte;Gasolina C;35157.800;35.1578;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);13;AM;Amazonas;Norte;Etanol hidratado;34531.896;34.531896;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);13;AM;Amazonas;Norte;Gasolina C;156634.825;156.634825;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);14;RR;Roraima;Norte;Etanol hidratado;486.948;0.486948;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);14;RR;Roraima;Norte;Gasolina C;45457.447;45.457447;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);15;PA;Pará;Norte;Etanol hidratado;9847.160;9.84716;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);15;PA;Pará;Norte;Gasolina C;319951.138;319.951138;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);16;AP;Amapá;Norte;Etanol hidratado;49.764;0.049764;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);16;AP;Amapá;Norte;Gasolina C;50464.390;50.46439;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);17;TO;Tocantins;Norte;Etanol hidratado;6443.598;6.443598;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);17;TO;Tocantins;Norte;Gasolina C;98038.100;98.0381;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);21;MA;Maranhão;Nordeste;Etanol hidratado;12168.420;12.16842;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);21;MA;Maranhão;Nordeste;Gasolina C;257003.867;257.003867;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);22;PI;Piauí;Nordeste;Etanol hidratado;18360.779;18.360779;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);22;PI;Piauí;Nordeste;Gasolina C;141043.000;141.043;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);23;CE;Ceará;Nordeste;Etanol hidratado;34053.760;34.05376;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);23;CE;Ceará;Nordeste;Gasolina C;361862.916;361.862916;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;16040.000;16.04;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);24;RN;Rio Grande do Norte;Nordeste;Gasolina C;155716.283;155.716283;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);25;PB;Paraíba;Nordeste;Etanol hidratado;32270.550;32.27055;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);25;PB;Paraíba;Nordeste;Gasolina C;174806.211;174.806211;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);26;PE;Pernambuco;Nordeste;Etanol hidratado;64244.882;64.244882;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);26;PE;Pernambuco;Nordeste;Gasolina C;347634.648;347.634648;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);27;AL;Alagoas;Nordeste;Etanol hidratado;17137.385;17.137385;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);27;AL;Alagoas;Nordeste;Gasolina C;119198.310;119.19831;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);28;SE;Sergipe;Nordeste;Etanol hidratado;7354.440;7.35444;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);28;SE;Sergipe;Nordeste;Gasolina C;97563.000;97.563;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);29;BA;Bahia;Nordeste;Etanol hidratado;101947.137;101.947137;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);29;BA;Bahia;Nordeste;Gasolina C;554691.391;554.691391;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);31;MG;Minas Gerais;Sudeste;Etanol hidratado;472452.921;472.452921;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);31;MG;Minas Gerais;Sudeste;Gasolina C;1060101.231;1060.101231;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);32;ES;Espírito Santo;Sudeste;Etanol hidratado;8776.814;8.776814;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);32;ES;Espírito Santo;Sudeste;Gasolina C;273735.498;273.735498;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;136407.315;136.407315;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);33;RJ;Rio de Janeiro;Sudeste;Gasolina C;476542.754;476.542754;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);35;SP;São Paulo;Sudeste;Etanol hidratado;1742142.879;1742.142879;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);35;SP;São Paulo;Sudeste;Gasolina C;2728959.856;2728.959856;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);41;PR;Paraná;Sul;Etanol hidratado;198837.261;198.837261;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);41;PR;Paraná;Sul;Gasolina C;812721.926;812.721926;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);42;SC;Santa Catarina;Sul;Etanol hidratado;12058.862;12.058862;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);42;SC;Santa Catarina;Sul;Gasolina C;767756.566;767.756566;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);43;RS;Rio Grande do Sul;Sul;Etanol hidratado;5412.355;5.412355;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);43;RS;Rio Grande do Sul;Sul;Gasolina C;867461.309;867.461309;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;37789.185;37.789185;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;190634.948;190.634948;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;182379.563;182.379563;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);51;MT;Mato Grosso;Centro-Oeste;Gasolina C;180981.139;180.981139;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);52;GO;Goiás;Centro-Oeste;Etanol hidratado;344842.378;344.842378;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);52;GO;Goiás;Centro-Oeste;Gasolina C;367589.312;367.589312;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;18341.000;18.341;;Variação não comparável
+2S2021;1;2021-10-01;2021-12-01;3;3;Parcial (3 meses);53;DF;Distrito Federal;Centro-Oeste;Gasolina C;270386.000;270.386;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;11;RO;Rondônia;Norte;Etanol hidratado;4702.562;4.702562;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;11;RO;Rondônia;Norte;Gasolina C;211569.702;211.569702;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;12;AC;Acre;Norte;Etanol hidratado;3078.229;3.078229;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;12;AC;Acre;Norte;Gasolina C;66066.500;66.0665;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;13;AM;Amazonas;Norte;Etanol hidratado;68969.670;68.96967;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;13;AM;Amazonas;Norte;Gasolina C;280239.961;280.239961;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;14;RR;Roraima;Norte;Etanol hidratado;1187.724;1.187724;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;14;RR;Roraima;Norte;Gasolina C;86234.060;86.23406;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;15;PA;Pará;Norte;Etanol hidratado;19998.102;19.998102;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;15;PA;Pará;Norte;Gasolina C;579365.189;579.365189;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;16;AP;Amapá;Norte;Etanol hidratado;164.035;0.164035;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;16;AP;Amapá;Norte;Gasolina C;91111.212;91.111212;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;17;TO;Tocantins;Norte;Etanol hidratado;14347.801;14.347801;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;17;TO;Tocantins;Norte;Gasolina C;177530.823;177.530823;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Etanol hidratado;25665.810;25.66581;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Gasolina C;456555.119;456.555119;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Etanol hidratado;45736.200;45.7362;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Gasolina C;244607.140;244.60714;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Etanol hidratado;65365.857;65.365857;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Gasolina C;647987.679;647.987679;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;38327.836;38.327836;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Gasolina C;276785.113;276.785113;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Etanol hidratado;73620.120;73.62012;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Gasolina C;316237.948;316.237948;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Etanol hidratado;129038.405;129.038405;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Gasolina C;604010.416;604.010416;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Etanol hidratado;41799.777;41.799777;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Gasolina C;209816.983;209.816983;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Etanol hidratado;19705.576;19.705576;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Gasolina C;175448.925;175.448925;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Etanol hidratado;254462.159;254.462159;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Gasolina C;978145.422;978.145422;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Etanol hidratado;1040919.306;1040.919306;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Gasolina C;1864603.321;1864.603321;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Etanol hidratado;22967.821;22.967821;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Gasolina C;490993.621;490.993621;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;268932.256;268.932256;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Gasolina C;881034.288;881.034288;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Etanol hidratado;3722238.688;3722.238688;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Gasolina C;4729208.236;4729.208236;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;41;PR;Paraná;Sul;Etanol hidratado;431566.057;431.566057;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;41;PR;Paraná;Sul;Gasolina C;1437216.044;1437.216044;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Etanol hidratado;28423.490;28.42349;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Gasolina C;1404544.168;1404.544168;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Etanol hidratado;13071.149;13.071149;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Gasolina C;1672980.591;1672.980591;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;76643.667;76.643667;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;338752.846;338.752846;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;368654.144;368.654144;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Gasolina C;320214.247;320.214247;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Etanol hidratado;702737.292;702.737292;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Gasolina C;616357.517;616.357517;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;42450.500;42.4505;;Variação não comparável
+1S2022;2;2022-01-01;2022-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Gasolina C;488662.143;488.662143;;Variação não comparável
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;11;RO;Rondônia;Norte;Etanol hidratado;3229.858;3.229858;-31.3171;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;11;RO;Rondônia;Norte;Gasolina C;249140.903;249.140903;17.7583;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;12;AC;Acre;Norte;Etanol hidratado;2973.326;2.973326;-3.4079;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;12;AC;Acre;Norte;Gasolina C;82292.350;82.29235;24.5599;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;13;AM;Amazonas;Norte;Etanol hidratado;54455.033;54.455033;-21.045;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;13;AM;Amazonas;Norte;Gasolina C;346441.358;346.441358;23.6231;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;14;RR;Roraima;Norte;Etanol hidratado;1118.638;1.118638;-5.8167;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;14;RR;Roraima;Norte;Gasolina C;99399.500;99.3995;15.2671;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;15;PA;Pará;Norte;Etanol hidratado;15263.960;15.26396;-23.673;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;15;PA;Pará;Norte;Gasolina C;699566.851;699.566851;20.7471;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;16;AP;Amapá;Norte;Etanol hidratado;119.195;0.119195;-27.3356;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;16;AP;Amapá;Norte;Gasolina C;104654.482;104.654482;14.8645;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;17;TO;Tocantins;Norte;Etanol hidratado;12205.500;12.2055;-14.9312;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;17;TO;Tocantins;Norte;Gasolina C;217072.723;217.072723;22.2733;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;21;MA;Maranhão;Nordeste;Etanol hidratado;16354.026;16.354026;-36.2809;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;21;MA;Maranhão;Nordeste;Gasolina C;544199.326;544.199326;19.1969;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;22;PI;Piauí;Nordeste;Etanol hidratado;30432.389;30.432389;-33.461;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;22;PI;Piauí;Nordeste;Gasolina C;306510.800;306.5108;25.3074;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;23;CE;Ceará;Nordeste;Etanol hidratado;49053.235;49.053235;-24.9559;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;23;CE;Ceará;Nordeste;Gasolina C;776967.426;776.967426;19.9047;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;24743.131;24.743131;-35.4434;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Gasolina C;338088.887;338.088887;22.1485;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;25;PB;Paraíba;Nordeste;Etanol hidratado;50292.740;50.29274;-31.6861;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;25;PB;Paraíba;Nordeste;Gasolina C;381858.716;381.858716;20.7504;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Etanol hidratado;85314.536;85.314536;-33.8844;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Gasolina C;739231.612;739.231612;22.3872;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;27;AL;Alagoas;Nordeste;Etanol hidratado;25651.997;25.651997;-38.6313;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;27;AL;Alagoas;Nordeste;Gasolina C;256757.352;256.757352;22.3721;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;28;SE;Sergipe;Nordeste;Etanol hidratado;13256.596;13.256596;-32.7267;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;28;SE;Sergipe;Nordeste;Gasolina C;205936.820;205.93682;17.3771;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;29;BA;Bahia;Nordeste;Etanol hidratado;204863.780;204.86378;-19.4915;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;29;BA;Bahia;Nordeste;Gasolina C;1161391.599;1161.391599;18.734;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Etanol hidratado;892859.143;892.859143;-14.224;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Gasolina C;2392817.881;2392.817881;28.3285;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Etanol hidratado;18926.258;18.926258;-17.5966;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Gasolina C;503816.818;503.816818;2.6117;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;282492.664;282.492664;5.0423;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Gasolina C;1182239.115;1182.239115;34.1876;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;35;SP;São Paulo;Sudeste;Etanol hidratado;4116572.262;4116.572262;10.594;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;35;SP;São Paulo;Sudeste;Gasolina C;5249639.039;5249.639039;11.0046;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;41;PR;Paraná;Sul;Etanol hidratado;397999.482;397.999482;-7.7779;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;41;PR;Paraná;Sul;Gasolina C;1738938.243;1738.938243;20.9935;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;42;SC;Santa Catarina;Sul;Etanol hidratado;27381.230;27.38123;-3.6669;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;42;SC;Santa Catarina;Sul;Gasolina C;1551270.675;1551.270675;10.4466;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Etanol hidratado;14054.210;14.05421;7.5208;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Gasolina C;1920247.612;1920.247612;14.78;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;68142.999;68.142999;-11.0912;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;426916.196;426.916196;26.0259;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;449232.947;449.232947;21.8576;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Gasolina C;337247.796;337.247796;5.3194;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Etanol hidratado;670299.150;670.29915;-4.616;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Gasolina C;802921.420;802.92142;30.2688;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;44255.897;44.255897;4.2529;Calculada
+2S2022;3;2022-07-01;2022-12-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Gasolina C;552938.664;552.938664;13.1536;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;11;RO;Rondônia;Norte;Etanol hidratado;4287.499;4.287499;32.7457;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;11;RO;Rondônia;Norte;Gasolina C;230053.691;230.053691;-7.6612;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;12;AC;Acre;Norte;Etanol hidratado;3270.224;3.270224;9.9854;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;12;AC;Acre;Norte;Gasolina C;75149.800;75.1498;-8.6795;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;13;AM;Amazonas;Norte;Etanol hidratado;77099.798;77.099798;41.5843;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;13;AM;Amazonas;Norte;Gasolina C;295217.024;295.217024;-14.7859;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;14;RR;Roraima;Norte;Etanol hidratado;1470.510;1.47051;31.4554;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;14;RR;Roraima;Norte;Gasolina C;89929.215;89.929215;-9.5275;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;15;PA;Pará;Norte;Etanol hidratado;17109.905;17.109905;12.0935;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;15;PA;Pará;Norte;Gasolina C;649391.499;649.391499;-7.1723;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;16;AP;Amapá;Norte;Etanol hidratado;154.380;0.15438;29.5189;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;16;AP;Amapá;Norte;Gasolina C;97208.775;97.208775;-7.1146;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;17;TO;Tocantins;Norte;Etanol hidratado;11950.800;11.9508;-2.0868;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;17;TO;Tocantins;Norte;Gasolina C;206770.907;206.770907;-4.7458;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Etanol hidratado;16944.958;16.944958;3.6134;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Gasolina C;521518.266;521.518266;-4.1678;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Etanol hidratado;25794.200;25.7942;-15.241;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Gasolina C;297429.827;297.429827;-2.9627;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Etanol hidratado;59759.268;59.759268;21.8253;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Gasolina C;735270.938;735.270938;-5.3666;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;26885.510;26.88551;8.6585;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Gasolina C;325450.813;325.450813;-3.7381;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Etanol hidratado;53188.570;53.18857;5.7579;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Gasolina C;380019.845;380.019845;-0.4816;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Etanol hidratado;90316.567;90.316567;5.863;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Gasolina C;719601.300;719.6013;-2.6555;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Etanol hidratado;30753.208;30.753208;19.8862;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Gasolina C;249677.850;249.67785;-2.7573;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Etanol hidratado;14559.261;14.559261;9.8265;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Gasolina C;206098.380;206.09838;0.0785;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Etanol hidratado;195891.236;195.891236;-4.3798;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Gasolina C;1159390.112;1159.390112;-0.1723;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Etanol hidratado;753421.781;753.421781;-15.6169;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Gasolina C;2416353.185;2416.353185;0.9836;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Etanol hidratado;19911.874;19.911874;5.2077;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Gasolina C;497591.495;497.591495;-1.2356;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;283826.182;283.826182;0.4721;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Gasolina C;1202443.951;1202.443951;1.709;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Etanol hidratado;3596989.436;3596.989436;-12.6217;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Gasolina C;5383461.855;5383.461855;2.5492;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;41;PR;Paraná;Sul;Etanol hidratado;365137.592;365.137592;-8.2568;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;41;PR;Paraná;Sul;Gasolina C;1708301.553;1708.301553;-1.7618;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Etanol hidratado;32475.594;32.475594;18.6053;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Gasolina C;1550158.401;1550.158401;-0.0717;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Etanol hidratado;16139.828;16.139828;14.8398;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Gasolina C;1892254.869;1892.254869;-1.4578;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;65028.166;65.028166;-4.571;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;414536.435;414.536435;-2.8998;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;415156.767;415.156767;-7.5854;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Gasolina C;342715.643;342.715643;1.6213;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Etanol hidratado;583277.615;583.277615;-12.9825;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Gasolina C;840658.698;840.658698;4.7;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;57978.000;57.978;31.0063;Calculada
+1S2023;4;2023-01-01;2023-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Gasolina C;534941.419;534.941419;-3.2548;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;11;RO;Rondônia;Norte;Etanol hidratado;8027.769;8.027769;87.2366;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;11;RO;Rondônia;Norte;Gasolina C;247258.772;247.258772;7.4787;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;12;AC;Acre;Norte;Etanol hidratado;5955.814;5.955814;82.1225;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;12;AC;Acre;Norte;Gasolina C;80109.700;80.1097;6.6;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;13;AM;Amazonas;Norte;Etanol hidratado;90162.890;90.16289;16.9431;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;13;AM;Amazonas;Norte;Gasolina C;309594.305;309.594305;4.8701;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;14;RR;Roraima;Norte;Etanol hidratado;1591.000;1.591;8.1938;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;14;RR;Roraima;Norte;Gasolina C;93030.589;93.030589;3.4487;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;15;PA;Pará;Norte;Etanol hidratado;28340.736;28.340736;65.6394;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;15;PA;Pará;Norte;Gasolina C;700800.489;700.800489;7.9165;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;16;AP;Amapá;Norte;Etanol hidratado;309.515;0.309515;100.4891;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;16;AP;Amapá;Norte;Gasolina C;101984.538;101.984538;4.9129;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;17;TO;Tocantins;Norte;Etanol hidratado;19018.390;19.01839;59.1391;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;17;TO;Tocantins;Norte;Gasolina C;220135.369;220.135369;6.4634;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;21;MA;Maranhão;Nordeste;Etanol hidratado;24839.120;24.83912;46.5871;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;21;MA;Maranhão;Nordeste;Gasolina C;552855.211;552.855211;6.0088;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;22;PI;Piauí;Nordeste;Etanol hidratado;33118.400;33.1184;28.3948;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;22;PI;Piauí;Nordeste;Gasolina C;321919.140;321.91914;8.2336;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;23;CE;Ceará;Nordeste;Etanol hidratado;79966.641;79.966641;33.8146;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;23;CE;Ceará;Nordeste;Gasolina C;780568.827;780.568827;6.1607;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;26407.000;26.407;-1.7798;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Gasolina C;342958.713;342.958713;5.3796;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;25;PB;Paraíba;Nordeste;Etanol hidratado;73072.230;73.07223;37.3833;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;25;PB;Paraíba;Nordeste;Gasolina C;379106.718;379.106718;-0.2403;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Etanol hidratado;122139.350;122.13935;35.2347;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Gasolina C;736011.452;736.011452;2.2805;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;27;AL;Alagoas;Nordeste;Etanol hidratado;33355.847;33.355847;8.463;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;27;AL;Alagoas;Nordeste;Gasolina C;254706.001;254.706001;2.0139;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;28;SE;Sergipe;Nordeste;Etanol hidratado;19319.100;19.3191;32.6929;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;28;SE;Sergipe;Nordeste;Gasolina C;212485.350;212.48535;3.099;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;29;BA;Bahia;Nordeste;Etanol hidratado;270642.108;270.642108;38.1594;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;29;BA;Bahia;Nordeste;Gasolina C;1168313.734;1168.313734;0.7697;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Etanol hidratado;1146581.205;1146.581205;52.1832;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Gasolina C;2351544.298;2351.544298;-2.6821;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Etanol hidratado;41357.408;41.357408;107.7022;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Gasolina C;498139.315;498.139315;0.1101;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;419725.847;419.725847;47.8813;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Gasolina C;1203175.597;1203.175597;0.0608;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;35;SP;São Paulo;Sudeste;Etanol hidratado;4451201.472;4451.201472;23.748;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;35;SP;São Paulo;Sudeste;Gasolina C;5048929.150;5048.92915;-6.2141;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;41;PR;Paraná;Sul;Etanol hidratado;530377.127;530.377127;45.254;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;41;PR;Paraná;Sul;Gasolina C;1659614.468;1659.614468;-2.85;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;42;SC;Santa Catarina;Sul;Etanol hidratado;68083.206;68.083206;109.6442;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;42;SC;Santa Catarina;Sul;Gasolina C;1547448.089;1547.448089;-0.1748;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Etanol hidratado;32570.850;32.57085;101.8042;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Gasolina C;1922486.638;1922.486638;1.5977;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;129530.981;129.530981;99.1921;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;397444.683;397.444683;-4.1231;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;510172.154;510.172154;22.8866;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Gasolina C;330864.050;330.86405;-3.4581;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Etanol hidratado;775979.421;775.979421;33.0378;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Gasolina C;791272.801;791.272801;-5.8747;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;129674.500;129.6745;123.6616;Calculada
+2S2023;5;2023-07-01;2023-12-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Gasolina C;517499.838;517.499838;-3.2605;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;11;RO;Rondônia;Norte;Etanol hidratado;11802.464;11.802464;47.0205;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;11;RO;Rondônia;Norte;Gasolina C;232273.002;232.273002;-6.0608;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;12;AC;Acre;Norte;Etanol hidratado;8141.914;8.141914;36.7053;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;12;AC;Acre;Norte;Gasolina C;73576.950;73.57695;-8.1548;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;13;AM;Amazonas;Norte;Etanol hidratado;102419.533;102.419533;13.5939;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;13;AM;Amazonas;Norte;Gasolina C;292697.164;292.697164;-5.4578;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;14;RR;Roraima;Norte;Etanol hidratado;2572.000;2.572;61.6593;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;14;RR;Roraima;Norte;Gasolina C;89958.500;89.9585;-3.3022;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;15;PA;Pará;Norte;Etanol hidratado;51036.358;51.036358;80.0813;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;15;PA;Pará;Norte;Gasolina C;657885.886;657.885886;-6.1237;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;16;AP;Amapá;Norte;Etanol hidratado;514.716;0.514716;66.2976;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;16;AP;Amapá;Norte;Gasolina C;95298.861;95.298861;-6.5556;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;17;TO;Tocantins;Norte;Etanol hidratado;28093.898;28.093898;47.7196;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;17;TO;Tocantins;Norte;Gasolina C;206714.948;206.714948;-6.0964;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Etanol hidratado;34777.789;34.777789;40.0122;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Gasolina C;531062.162;531.062162;-3.9419;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Etanol hidratado;39167.200;39.1672;18.2642;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Gasolina C;312832.800;312.8328;-2.8226;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Etanol hidratado;103545.688;103.545688;29.4861;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Gasolina C;753578.986;753.578986;-3.4577;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;35511.400;35.5114;34.4772;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Gasolina C;325990.019;325.990019;-4.9477;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Etanol hidratado;96238.016;96.238016;31.7026;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Gasolina C;372357.537;372.357537;-1.7803;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Etanol hidratado;157336.950;157.33695;28.8176;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Gasolina C;707652.045;707.652045;-3.8531;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Etanol hidratado;42944.369;42.944369;28.7462;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Gasolina C;249782.002;249.782002;-1.9332;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Etanol hidratado;29730.166;29.730166;53.89;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Gasolina C;209999.765;209.999765;-1.1698;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Etanol hidratado;323710.763;323.710763;19.6084;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Gasolina C;1152753.325;1152.753325;-1.3319;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Etanol hidratado;1283659.919;1283.659919;11.9554;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Gasolina C;2159324.756;2159.324756;-8.1742;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Etanol hidratado;65326.349;65.326349;57.9556;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Gasolina C;477505.253;477.505253;-4.1422;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;538683.289;538.683289;28.3417;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Gasolina C;1139635.865;1139.635865;-5.281;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Etanol hidratado;4971919.437;4971.919437;11.6984;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Gasolina C;4529821.973;4529.821973;-10.2815;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;41;PR;Paraná;Sul;Etanol hidratado;675142.618;675.142618;27.2948;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;41;PR;Paraná;Sul;Gasolina C;1512903.351;1512.903351;-8.8401;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Etanol hidratado;129081.767;129.081767;89.5941;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Gasolina C;1530469.677;1530.469677;-1.0972;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Etanol hidratado;54578.779;54.578779;67.5694;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Gasolina C;1859815.662;1859.815662;-3.2599;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;180469.297;180.469297;39.3252;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;345024.099;345.024099;-13.1894;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;536003.175;536.003175;5.0632;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Gasolina C;293664.809;293.664809;-11.2431;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Etanol hidratado;833246.852;833.246852;7.38;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Gasolina C;716808.175;716.808175;-9.4107;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;193224.400;193.2244;49.0072;Calculada
+1S2024;6;2024-01-01;2024-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Gasolina C;459455.300;459.4553;-11.2163;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;11;RO;Rondônia;Norte;Etanol hidratado;18383.839;18.383839;55.7627;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;11;RO;Rondônia;Norte;Gasolina C;245072.950;245.07295;5.5107;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;12;AC;Acre;Norte;Etanol hidratado;12296.829;12.296829;51.0312;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;12;AC;Acre;Norte;Gasolina C;78261.346;78.261346;6.3667;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;13;AM;Amazonas;Norte;Etanol hidratado;121954.161;121.954161;19.0731;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;13;AM;Amazonas;Norte;Gasolina C;310995.104;310.995104;6.2515;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;14;RR;Roraima;Norte;Etanol hidratado;5351.000;5.351;108.0482;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;14;RR;Roraima;Norte;Gasolina C;97019.870;97.01987;7.8496;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;15;PA;Pará;Norte;Etanol hidratado;60666.249;60.666249;18.8687;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;15;PA;Pará;Norte;Gasolina C;728158.180;728.15818;10.6815;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;16;AP;Amapá;Norte;Etanol hidratado;1460.665;1.460665;183.7808;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;16;AP;Amapá;Norte;Gasolina C;104037.082;104.037082;9.1693;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;17;TO;Tocantins;Norte;Etanol hidratado;33478.608;33.478608;19.1668;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;17;TO;Tocantins;Norte;Gasolina C;224710.900;224.7109;8.7057;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;21;MA;Maranhão;Nordeste;Etanol hidratado;33785.930;33.78593;-2.852;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;21;MA;Maranhão;Nordeste;Gasolina C;581643.349;581.643349;9.5245;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;22;PI;Piauí;Nordeste;Etanol hidratado;21754.800;21.7548;-44.4566;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;22;PI;Piauí;Nordeste;Gasolina C;344259.371;344.259371;10.0458;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;23;CE;Ceará;Nordeste;Etanol hidratado;87039.130;87.03913;-15.9413;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;23;CE;Ceará;Nordeste;Gasolina C;838032.209;838.032209;11.207;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;29315.200;29.3152;-17.4485;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Gasolina C;351789.814;351.789814;7.9143;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;25;PB;Paraíba;Nordeste;Etanol hidratado;95117.068;95.117068;-1.1648;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;25;PB;Paraíba;Nordeste;Gasolina C;396728.703;396.728703;6.5451;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Etanol hidratado;151478.550;151.47855;-3.7235;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Gasolina C;764182.343;764.182343;7.9884;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;27;AL;Alagoas;Nordeste;Etanol hidratado;41504.566;41.504566;-3.3527;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;27;AL;Alagoas;Nordeste;Gasolina C;274339.000;274.339;9.8314;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;28;SE;Sergipe;Nordeste;Etanol hidratado;27868.000;27.868;-6.2636;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;28;SE;Sergipe;Nordeste;Gasolina C;225499.989;225.499989;7.3811;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;29;BA;Bahia;Nordeste;Etanol hidratado;339670.751;339.670751;4.9303;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;29;BA;Bahia;Nordeste;Gasolina C;1252461.996;1252.461996;8.6496;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Etanol hidratado;1237467.030;1237.46703;-3.5985;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Gasolina C;2387653.420;2387.65342;10.5741;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Etanol hidratado;75307.434;75.307434;15.2788;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Gasolina C;505664.591;505.664591;5.8972;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;558409.167;558.409167;3.6619;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Gasolina C;1213574.969;1213.574969;6.488;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;35;SP;São Paulo;Sudeste;Etanol hidratado;5180484.768;5180.484768;4.1949;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;35;SP;São Paulo;Sudeste;Gasolina C;4832073.626;4832.073626;6.6725;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;41;PR;Paraná;Sul;Etanol hidratado;669083.422;669.083422;-0.8975;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;41;PR;Paraná;Sul;Gasolina C;1639729.239;1639.729239;8.3829;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;42;SC;Santa Catarina;Sul;Etanol hidratado;151738.551;151.738551;17.5523;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;42;SC;Santa Catarina;Sul;Gasolina C;1584635.567;1584.635567;3.5392;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Etanol hidratado;63280.145;63.280145;15.9428;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Gasolina C;1978784.132;1978.784132;6.3968;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;185896.363;185.896363;3.0072;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;365092.018;365.092018;5.8164;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;572297.298;572.297298;6.7713;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Gasolina C;309648.073;309.648073;5.4427;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Etanol hidratado;870330.596;870.330596;4.4505;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Gasolina C;766956.404;766.956404;6.996;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;197960.194;197.960194;2.4509;Calculada
+2S2024;7;2024-07-01;2024-12-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Gasolina C;486338.007;486.338007;5.851;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;11;RO;Rondônia;Norte;Etanol hidratado;19569.375;19.569375;6.4488;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;11;RO;Rondônia;Norte;Gasolina C;224160.390;224.16039;-8.5332;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;12;AC;Acre;Norte;Etanol hidratado;11965.045;11.965045;-2.6981;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;12;AC;Acre;Norte;Gasolina C;71676.500;71.6765;-8.4139;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;13;AM;Amazonas;Norte;Etanol hidratado;106749.220;106.74922;-12.4678;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;13;AM;Amazonas;Norte;Gasolina C;289621.234;289.621234;-6.8727;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;14;RR;Roraima;Norte;Etanol hidratado;7497.500;7.4975;40.114;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;14;RR;Roraima;Norte;Gasolina C;87157.112;87.157112;-10.1657;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;15;PA;Pará;Norte;Etanol hidratado;63080.845;63.080845;3.9801;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;15;PA;Pará;Norte;Gasolina C;679269.773;679.269773;-6.714;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;16;AP;Amapá;Norte;Etanol hidratado;1159.000;1.159;-20.6526;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;16;AP;Amapá;Norte;Gasolina C;94842.264;94.842264;-8.838;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;17;TO;Tocantins;Norte;Etanol hidratado;30163.562;30.163562;-9.902;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;17;TO;Tocantins;Norte;Gasolina C;212499.256;212.499256;-5.4344;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Etanol hidratado;35269.300;35.2693;4.3905;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Gasolina C;537804.597;537.804597;-7.5371;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Etanol hidratado;16567.487;16.567487;-23.8445;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Gasolina C;323879.781;323.879781;-5.9198;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Etanol hidratado;86920.892;86.920892;-0.1358;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Gasolina C;794486.886;794.486886;-5.1961;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;28951.150;28.95115;-1.2418;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Gasolina C;333061.417;333.061417;-5.3237;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Etanol hidratado;94246.290;94.24629;-0.9155;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Gasolina C;382284.457;382.284457;-3.6408;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Etanol hidratado;158083.690;158.08369;4.3604;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Gasolina C;725939.948;725.939948;-5.0044;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Etanol hidratado;39284.000;39.284;-5.3502;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Gasolina C;263984.992;263.984992;-3.7742;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Etanol hidratado;32587.061;32.587061;16.9336;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Gasolina C;214094.014;214.094014;-5.0581;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Etanol hidratado;330630.932;330.630932;-2.6613;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Gasolina C;1209107.849;1209.107849;-3.4615;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Etanol hidratado;1118779.324;1118.779324;-9.5912;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Gasolina C;2376273.393;2376.273393;-0.4766;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Etanol hidratado;80204.679;80.204679;6.503;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Gasolina C;491606.365;491.606365;-2.7801;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;572117.359;572.117359;2.4549;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Gasolina C;1207710.317;1207.710317;-0.4833;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Etanol hidratado;5030493.046;5030.493046;-2.8953;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Gasolina C;4666671.619;4666.671619;-3.423;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;41;PR;Paraná;Sul;Etanol hidratado;644059.495;644.059495;-3.74;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;41;PR;Paraná;Sul;Gasolina C;1586909.131;1586.909131;-3.2213;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Etanol hidratado;163337.159;163.337159;7.6438;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Gasolina C;1550616.574;1550.616574;-2.1468;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Etanol hidratado;65582.916;65.582916;3.639;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Gasolina C;1953822.909;1953.822909;-1.2614;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;177797.699;177.797699;-4.3565;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;341140.344;341.140344;-6.5604;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;531103.675;531.103675;-7.1979;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Gasolina C;304107.123;304.107123;-1.7894;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Etanol hidratado;821750.494;821.750494;-5.5818;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Gasolina C;773894.906;773.894906;0.9047;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;159594.300;159.5943;-19.3806;Calculada
+1S2025;8;2025-01-01;2025-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Gasolina C;474482.369;474.482369;-2.4377;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;11;RO;Rondônia;Norte;Etanol hidratado;17646.312;17.646312;-9.8269;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;11;RO;Rondônia;Norte;Gasolina C;248960.600;248.9606;11.0636;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;12;AC;Acre;Norte;Etanol hidratado;11345.301;11.345301;-5.1796;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;12;AC;Acre;Norte;Gasolina C;79927.800;79.9278;11.5119;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;13;AM;Amazonas;Norte;Etanol hidratado;94280.801;94.280801;-11.6801;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;13;AM;Amazonas;Norte;Gasolina C;337097.258;337.097258;16.3925;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;14;RR;Roraima;Norte;Etanol hidratado;8015.879;8.015879;6.914;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;14;RR;Roraima;Norte;Gasolina C;95672.947;95.672947;9.7707;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;15;PA;Pará;Norte;Etanol hidratado;62941.121;62.941121;-0.2215;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;15;PA;Pará;Norte;Gasolina C;763226.194;763.226194;12.3598;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;16;AP;Amapá;Norte;Etanol hidratado;984.000;0.984;-15.0992;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;16;AP;Amapá;Norte;Gasolina C;105386.659;105.386659;11.1178;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;17;TO;Tocantins;Norte;Etanol hidratado;30057.937;30.057937;-0.3502;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;17;TO;Tocantins;Norte;Gasolina C;236239.900;236.2399;11.1721;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;21;MA;Maranhão;Nordeste;Etanol hidratado;29793.930;29.79393;-15.5245;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;21;MA;Maranhão;Nordeste;Gasolina C;602751.458;602.751458;12.0763;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;22;PI;Piauí;Nordeste;Etanol hidratado;31412.500;31.4125;89.6033;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;22;PI;Piauí;Nordeste;Gasolina C;362935.050;362.93505;12.0586;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;23;CE;Ceará;Nordeste;Etanol hidratado;91380.571;91.380571;5.1307;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;23;CE;Ceará;Nordeste;Gasolina C;880789.632;880.789632;10.8627;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;26160.652;26.160652;-9.6386;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Gasolina C;372328.923;372.328923;11.7899;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;25;PB;Paraíba;Nordeste;Etanol hidratado;89416.269;89.416269;-5.1249;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;25;PB;Paraíba;Nordeste;Gasolina C;418171.459;418.171459;9.3875;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Etanol hidratado;163675.300;163.6753;3.5371;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Gasolina C;791279.534;791.279534;9.0007;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;27;AL;Alagoas;Nordeste;Etanol hidratado;33811.000;33.811;-13.9319;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;27;AL;Alagoas;Nordeste;Gasolina C;289884.149;289.884149;9.8108;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;28;SE;Sergipe;Nordeste;Etanol hidratado;29883.700;29.8837;-8.2958;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;28;SE;Sergipe;Nordeste;Gasolina C;228839.815;228.839815;6.8875;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;29;BA;Bahia;Nordeste;Etanol hidratado;318926.442;318.926442;-3.54;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;29;BA;Bahia;Nordeste;Gasolina C;1306490.151;1306.490151;8.0541;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Etanol hidratado;1105245.175;1105.245175;-1.2097;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Gasolina C;2635139.791;2635.139791;10.8938;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Etanol hidratado;82165.771;82.165771;2.4451;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Gasolina C;537984.148;537.984148;9.4339;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;584352.017;584.352017;2.1385;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Gasolina C;1308252.828;1308.252828;8.3251;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;35;SP;São Paulo;Sudeste;Etanol hidratado;5110554.612;5110.554612;1.5915;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;35;SP;São Paulo;Sudeste;Gasolina C;5084337.643;5084.337643;8.95;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;41;PR;Paraná;Sul;Etanol hidratado;644682.204;644.682204;0.0967;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;41;PR;Paraná;Sul;Gasolina C;1760338.947;1760.338947;10.9288;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;42;SC;Santa Catarina;Sul;Etanol hidratado;144924.472;144.924472;-11.2728;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;42;SC;Santa Catarina;Sul;Gasolina C;1642896.823;1642.896823;5.9512;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Etanol hidratado;64910.857;64.910857;-1.0247;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Gasolina C;2052875.334;2052.875334;5.0697;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;180663.311;180.663311;1.6117;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;377232.910;377.23291;10.58;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;558119.412;558.119412;5.0867;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Gasolina C;343376.195;343.376195;12.9129;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Etanol hidratado;801978.287;801.978287;-2.4061;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Gasolina C;861273.939;861.273939;11.2908;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;141410.000;141.41;-11.3941;Calculada
+2S2025;9;2025-07-01;2025-12-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Gasolina C;524233.600;524.2336;10.4854;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;11;RO;Rondônia;Norte;Etanol hidratado;17099.213;17.099213;-3.1004;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;11;RO;Rondônia;Norte;Gasolina C;233365.144;233.365144;-6.2642;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;12;AC;Acre;Norte;Etanol hidratado;9695.561;9.695561;-14.5412;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;12;AC;Acre;Norte;Gasolina C;76765.501;76.765501;-3.9564;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;13;AM;Amazonas;Norte;Etanol hidratado;92002.802;92.002802;-2.4162;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;13;AM;Amazonas;Norte;Gasolina C;312853.749;312.853749;-7.1918;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;14;RR;Roraima;Norte;Etanol hidratado;10017.126;10.017126;24.966;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;14;RR;Roraima;Norte;Gasolina C;88206.650;88.20665;-7.804;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;15;PA;Pará;Norte;Etanol hidratado;65044.633;65.044633;3.342;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;15;PA;Pará;Norte;Gasolina C;718461.092;718.461092;-5.8652;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;16;AP;Amapá;Norte;Etanol hidratado;838.000;0.838;-14.8374;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;16;AP;Amapá;Norte;Gasolina C;98618.454;98.618454;-6.4223;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;17;TO;Tocantins;Norte;Etanol hidratado;26547.687;26.547687;-11.6783;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;17;TO;Tocantins;Norte;Gasolina C;225934.726;225.934726;-4.3622;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Etanol hidratado;33463.236;33.463236;12.3156;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;21;MA;Maranhão;Nordeste;Gasolina C;573214.216;573.214216;-4.9004;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Etanol hidratado;26278.000;26.278;-16.3454;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;22;PI;Piauí;Nordeste;Gasolina C;344740.100;344.7401;-5.0133;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Etanol hidratado;99829.374;99.829374;9.2457;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;23;CE;Ceará;Nordeste;Gasolina C;835848.747;835.848747;-5.1023;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;24276.865;24.276865;-7.2008;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;24;RN;Rio Grande do Norte;Nordeste;Gasolina C;358672.450;358.67245;-3.6679;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Etanol hidratado;92987.280;92.98728;3.9937;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;25;PB;Paraíba;Nordeste;Gasolina C;407924.351;407.924351;-2.4505;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Etanol hidratado;173795.803;173.795803;6.1833;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;26;PE;Pernambuco;Nordeste;Gasolina C;750466.163;750.466163;-5.1579;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Etanol hidratado;29870.182;29.870182;-11.6554;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;27;AL;Alagoas;Nordeste;Gasolina C;284657.638;284.657638;-1.803;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Etanol hidratado;31629.499;31.629499;5.842;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;28;SE;Sergipe;Nordeste;Gasolina C;223249.484;223.249484;-2.4429;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Etanol hidratado;365112.482;365.112482;14.4817;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;29;BA;Bahia;Nordeste;Gasolina C;1250526.917;1250.526917;-4.2835;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Etanol hidratado;999386.664;999.386664;-9.5778;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;31;MG;Minas Gerais;Sudeste;Gasolina C;2591486.736;2591.486736;-1.6566;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Etanol hidratado;80052.823;80.052823;-2.5716;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;32;ES;Espírito Santo;Sudeste;Gasolina C;532859.676;532.859676;-0.9525;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;577951.366;577.951366;-1.0953;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;33;RJ;Rio de Janeiro;Sudeste;Gasolina C;1276594.158;1276.594158;-2.4199;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Etanol hidratado;5041681.131;5041.681131;-1.3477;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;35;SP;São Paulo;Sudeste;Gasolina C;4893740.906;4893.740906;-3.7487;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;41;PR;Paraná;Sul;Etanol hidratado;648033.829;648.033829;0.5199;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;41;PR;Paraná;Sul;Gasolina C;1682374.180;1682.37418;-4.429;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Etanol hidratado;154173.019;154.173019;6.3816;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;42;SC;Santa Catarina;Sul;Gasolina C;1613721.279;1613.721279;-1.7759;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Etanol hidratado;68641.844;68.641844;5.7479;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;43;RS;Rio Grande do Sul;Sul;Gasolina C;1975237.358;1975.237358;-3.7819;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;178958.312;178.958312;-0.9437;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;358910.613;358.910613;-4.857;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;519150.530;519.15053;-6.9822;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;51;MT;Mato Grosso;Centro-Oeste;Gasolina C;335613.505;335.613505;-2.2607;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Etanol hidratado;736912.577;736.912577;-8.1132;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;52;GO;Goiás;Centro-Oeste;Gasolina C;855676.885;855.676885;-0.6499;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;132991.697;132.991697;-5.9531;Calculada
+1S2026;10;2026-01-01;2026-06-01;6;6;Completo;53;DF;Distrito Federal;Centro-Oeste;Gasolina C;514859.799;514.859799;-1.7881;Calculada
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);11;RO;Rondônia;Norte;Etanol hidratado;16634.388;16.634388;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);11;RO;Rondônia;Norte;Gasolina C;169928.667;169.928667;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);12;AC;Acre;Norte;Etanol hidratado;6519.469;6.519469;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);12;AC;Acre;Norte;Gasolina C;59427.700;59.4277;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);13;AM;Amazonas;Norte;Etanol hidratado;79571.111;79.571111;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);13;AM;Amazonas;Norte;Gasolina C;232948.988;232.948988;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);14;RR;Roraima;Norte;Etanol hidratado;8236.054;8.236054;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);14;RR;Roraima;Norte;Gasolina C;67309.203;67.309203;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);15;PA;Pará;Norte;Etanol hidratado;59230.584;59.230584;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);15;PA;Pará;Norte;Gasolina C;531778.718;531.778718;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);16;AP;Amapá;Norte;Etanol hidratado;648.000;0.648;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);16;AP;Amapá;Norte;Gasolina C;74959.677;74.959677;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);17;TO;Tocantins;Norte;Etanol hidratado;25166.876;25.166876;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);17;TO;Tocantins;Norte;Gasolina C;163322.011;163.322011;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);21;MA;Maranhão;Nordeste;Etanol hidratado;31292.013;31.292013;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);21;MA;Maranhão;Nordeste;Gasolina C;414402.058;414.402058;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);22;PI;Piauí;Nordeste;Etanol hidratado;29143.831;29.143831;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);22;PI;Piauí;Nordeste;Gasolina C;247684.463;247.684463;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);23;CE;Ceará;Nordeste;Etanol hidratado;85005.424;85.005424;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);23;CE;Ceará;Nordeste;Gasolina C;598524.385;598.524385;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);24;RN;Rio Grande do Norte;Nordeste;Etanol hidratado;20566.893;20.566893;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);24;RN;Rio Grande do Norte;Nordeste;Gasolina C;251445.393;251.445393;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);25;PB;Paraíba;Nordeste;Etanol hidratado;68026.585;68.026585;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);25;PB;Paraíba;Nordeste;Gasolina C;287657.061;287.657061;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);26;PE;Pernambuco;Nordeste;Etanol hidratado;134458.012;134.458012;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);26;PE;Pernambuco;Nordeste;Gasolina C;525223.337;525.223337;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);27;AL;Alagoas;Nordeste;Etanol hidratado;27694.784;27.694784;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);27;AL;Alagoas;Nordeste;Gasolina C;197055.808;197.055808;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);28;SE;Sergipe;Nordeste;Etanol hidratado;21952.320;21.95232;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);28;SE;Sergipe;Nordeste;Gasolina C;157450.741;157.450741;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);29;BA;Bahia;Nordeste;Etanol hidratado;309803.199;309.803199;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);29;BA;Bahia;Nordeste;Gasolina C;839944.305;839.944305;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);31;MG;Minas Gerais;Sudeste;Etanol hidratado;849716.012;849.716012;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);31;MG;Minas Gerais;Sudeste;Gasolina C;1739180.063;1739.180063;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);32;ES;Espírito Santo;Sudeste;Etanol hidratado;60662.215;60.662215;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);32;ES;Espírito Santo;Sudeste;Gasolina C;363154.121;363.154121;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);33;RJ;Rio de Janeiro;Sudeste;Etanol hidratado;412031.199;412.031199;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);33;RJ;Rio de Janeiro;Sudeste;Gasolina C;861631.958;861.631958;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);35;SP;São Paulo;Sudeste;Etanol hidratado;3814518.621;3814.518621;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);35;SP;São Paulo;Sudeste;Gasolina C;3192263.461;3192.263461;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);41;PR;Paraná;Sul;Etanol hidratado;512653.621;512.653621;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);41;PR;Paraná;Sul;Gasolina C;1115253.040;1115.25304;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);42;SC;Santa Catarina;Sul;Etanol hidratado;133749.765;133.749765;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);42;SC;Santa Catarina;Sul;Gasolina C;1053749.886;1053.749886;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);43;RS;Rio Grande do Sul;Sul;Etanol hidratado;65093.623;65.093623;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);43;RS;Rio Grande do Sul;Sul;Gasolina C;1329150.483;1329.150483;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);50;MS;Mato Grosso do Sul;Centro-Oeste;Etanol hidratado;147435.327;147.435327;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);50;MS;Mato Grosso do Sul;Centro-Oeste;Gasolina C;237883.182;237.883182;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);51;MT;Mato Grosso;Centro-Oeste;Etanol hidratado;409762.513;409.762513;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);51;MT;Mato Grosso;Centro-Oeste;Gasolina C;219320.848;219.320848;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);52;GO;Goiás;Centro-Oeste;Etanol hidratado;585158.132;585.158132;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);52;GO;Goiás;Centro-Oeste;Gasolina C;543841.808;543.841808;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);53;DF;Distrito Federal;Centro-Oeste;Etanol hidratado;140969.034;140.969034;;Variação não comparável
+2S2026;11;2026-07-01;2026-10-01;4;4;Parcial (4 meses);53;DF;Distrito Federal;Centro-Oeste;Gasolina C;330191.521;330.191521;;Variação não comparável

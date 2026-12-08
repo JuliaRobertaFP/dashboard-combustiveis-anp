@@ -1,0 +1,31 @@
+<aside class="ia" id="assistente" aria-label="Assistente de IA">
+  <div class="ia-topo">
+    <div class="ia-titulo"><h2>Assistente de IA</h2><button type="button" class="ia-fechar" id="ia-fechar" aria-label="Fechar o assistente">×</button></div>
+    <p class="ia-aviso">Para usar a IA, é preciso abrir este painel no Claude conectado a uma conta Claude. As perguntas usam o limite da sua conta; não há custo para o autor do painel. As respostas usam só as tabelas e os cálculos deste painel e podem conter erros: confira os números nos gráficos.</p>
+    <p class="ia-estado" id="ia-estado" role="status">Verificando se a IA está disponível…</p>
+    <p class="ia-ctx" id="ia-contexto">Filtros: —</p>
+    <div class="ia-foco" id="ia-foco" hidden><span id="ia-foco-nome"></span><button type="button" id="ia-foco-limpar" aria-label="Remover o bloco em foco">×</button></div>
+  </div>
+  <div class="ia-msgs" id="ia-mensagens" aria-live="polite">
+    <div class="ia-sug" id="ia-sugestoes">
+      <p>Sugestões de perguntas:</p>
+      <button type="button">O que significa a variação semestral exibida? Quais semestres foram comparados?</button>
+      <button type="button">Qual foi a tendência do preço do etanol no período? Há algum semestre que exige cuidado na leitura?</button>
+      <button type="button">Compare São Paulo e Bahia: posição no ranking e variação do último semestre completo.</button>
+      <button type="button">O volume de etanol caiu no 2S2026? Isso tem relação com a queda do preço?</button>
+      <button type="button">Em quais períodos o etanol foi mais competitivo frente à gasolina? O que mudou?</button>
+      <button type="button">Qual a tendência do preço da gasolina e há base para estimar o próximo semestre?</button>
+    </div>
+  </div>
+  <form class="ia-form" id="ia-form">
+    <label for="ia-pergunta" class="ia-ctx">Sua pergunta</label>
+    <textarea id="ia-pergunta" rows="3" placeholder="Ex.: Quais UFs tiveram cobertura reduzida no período?" disabled></textarea>
+    <div class="ia-acoes">
+      <button type="submit" class="prim" id="ia-enviar" disabled>Enviar</button>
+      <button type="button" id="ia-parar" hidden>Parar</button>
+      <button type="button" id="ia-nova">Nova conversa</button>
+      <span class="dica">Enter envia · Shift+Enter quebra linha</span>
+    </div>
+  </form>
+</aside>
+<button type="button" class="ia-fab" id="ia-fab" aria-controls="assistente">Perguntar à IA</button>

@@ -1,0 +1,14 @@
+ordem;etapa;regra;registros
+1;Linhas lidas dos arquivos (sem cabecalho);todas;4704689
+2;Linhas totalmente vazias;"T1: nao sao registros; log em lpc_linhas_vazias.csv";1477
+3;Registros com dados;-;4703212
+4;Fora do periodo (antes de 01/10/2021 ou depois de 31/10/2026);"T2: fora do recorte; nao carregados";230203
+5;GNV no periodo;"T3: produto fora desta versao (D06); nao carregado";91829
+6;Outros produtos nao aprovados;T3;0
+7;Data de coleta invalida;T2;0
+8;Base consolidada (5 produtos, recorte);todas mantidas em lpc_registros.parquet;4381180
+9;Copias identicas excedentes;"T4: fora do calculo, mantidas na base com flag; log lpc_duplicadas_exatas.csv";14
+10;Preco invalido / unidade divergente / UF invalida;T5;0
+11;Conflito de preco no mesmo posto, produto e dia;"T6: mantidos no calculo; so alerta (log)";8
+12;Preco atipico (<0,5x ou >2x a mediana UF-mes-produto);"T7: mantidos no calculo; so alerta (log)";1
+13;Registros validos usados no calculo;incluido_no_calculo = sim;4381166

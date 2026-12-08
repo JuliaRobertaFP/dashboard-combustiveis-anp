@@ -1,0 +1,9 @@
+arquivo_origem;linha_arquivo;data_coleta;uf_sigla;municipio;cnpj_normalizado;revenda;produto;valor_venda_original;incluido_no_calculo
+mensal/2024/precos-gasolina-etanol-06.csv;14036;2024-06-10;SP;TAUBATE;00008226000139;AUTO POSTO MANGUEIRA II LTDA;Gasolina aditivada;5,59;sim
+mensal/2024/precos-gasolina-etanol-06.csv;14038;2024-06-10;SP;TAUBATE;00008226000139;AUTO POSTO MANGUEIRA II LTDA;Gasolina aditivada;5,77;sim
+mensal/2024/precos-gasolina-etanol-06.csv;21287;2024-06-12;SP;TAUBATE;00008226000139;AUTO POSTO MANGUEIRA II LTDA;Gasolina aditivada;5,59;sim
+mensal/2024/precos-gasolina-etanol-06.csv;21289;2024-06-12;SP;TAUBATE;00008226000139;AUTO POSTO MANGUEIRA II LTDA;Gasolina aditivada;5,77;sim
+mensal/2024/precos-gasolina-etanol-06.csv;14035;2024-06-10;SP;TAUBATE;00008226000139;AUTO POSTO MANGUEIRA II LTDA;Gasolina comum;5,48;sim
+mensal/2024/precos-gasolina-etanol-06.csv;14037;2024-06-10;SP;TAUBATE;00008226000139;AUTO POSTO MANGUEIRA II LTDA;Gasolina comum;5,65;sim
+mensal/2024/precos-gasolina-etanol-06.csv;21286;2024-06-12;SP;TAUBATE;00008226000139;AUTO POSTO MANGUEIRA II LTDA;Gasolina comum;5,48;sim
+mensal/2024/precos-gasolina-etanol-06.csv;21288;2024-06-12;SP;TAUBATE;00008226000139;AUTO POSTO MANGUEIRA II LTDA;Gasolina comum;5,65;sim

@@ -1,0 +1,157 @@
+<div class="anp" data-read lang="pt-BR">
+<header class="anp-head" id="cabecalho">
+  <div class="marca">
+    <h1>Mercado brasileiro de combustíveis</h1>
+    <p class="sub">Preços ao consumidor e volume vendido a postos revendedores · out/2021–out/2026 · Fonte: ANP</p>
+  </div>
+  <div class="head-acoes">
+    <span class="versao" title="Versão 2: mesmos dados, cálculos e gráficos da versão 1, com assistente de IA integrado">V2 · IA integrada</span>
+    <details class="anp-sobre" id="sobre-os-dados">
+      <summary>Sobre os dados</summary>
+      <div class="corpo">
+        <dl>
+          <dt>Preço médio</dt>
+          <dd>Média simples dos preços de venda registrados pela ANP no Levantamento de Preços de Combustíveis (LPC), em R$/litro. Em um período com vários semestres, é a média de todos os registros do período (média dos semestres ponderada pelo número de registros). Representa os postos pesquisados, não todos os postos. Cada registro pesa igual: UFs e meses com mais coleta pesam mais, e meses com cobertura reduzida pesam menos.</dd>
+          <dt>Variação semestral</dt>
+          <dd>Compara o último semestre completo do período selecionado com o semestre completo imediatamente anterior, também dentro da seleção, usando só os municípios pesquisados nos dois semestres. Sem dois semestres completos consecutivos, aparece "Variação não comparável". Com menos de 3 municípios comuns, a variação recebe aviso de baixa comparabilidade. Por usar só municípios comuns, a variação pode não coincidir com a diferença entre os preços médios dos dois semestres.</dd>
+          <dt>Postos e municípios pesquisados</dt>
+          <dd>Contagem do último semestre do período selecionado. Quando esse semestre é parcial, aparece "(parcial)": a contagem é menor por cobrir menos meses, não por redução da pesquisa ou do mercado.</dd>
+          <dt>UF de maior e de menor preço</dt>
+          <dd>Compara as 27 UFs pelo preço médio do período, arredondado a 2 casas. UFs com o mesmo preço exibido dividem a posição (1, 2, 2, 4) e todas são listadas.</dd>
+          <dt>Cobertura reduzida</dt>
+          <dd>Mês em que o número de postos ou de municípios pesquisados ficou abaixo de 90% da mediana daquela UF e combustível (no Brasil, do combustível), considerando os meses com coleta. Os dados desses meses são mantidos. No mapa, a UF recebe contorno pontilhado quando mais da metade dos meses do período tem cobertura reduzida.</dd>
+          <dt>Volume</dt>
+          <dd>Volume vendido a postos revendedores (segmento "Posto Revendedor"), Gasolina C e Etanol hidratado, em litros. Fonte: ANP, vendas de combustíveis por segmento. O diesel fica fora porque a fonte não separa o diesel rodoviário vendido a postos; o GNV não faz parte desta versão. Vendas sem UF identificada ("NI") não são atribuídas a nenhum estado.</dd>
+          <dt>Semestres parciais</dt>
+          <dd>2S2021 tem 3 meses (out–dez/2021) e 2S2026 tem 4 meses (jul–out/2026). A variação de 1S2022 não é comparável, porque o semestre anterior é parcial.</dd>
+          <dt>Mapa</dt>
+          <dd>Ao selecionar uma UF, o mapa aproxima e destaca o estado. A visão é estadual: o painel não tem malha de municípios, então não há detalhe municipal no mapa.</dd>
+          <dt>Tabelas usadas</dt>
+          <dd>preco_semestral_brasil, preco_semestral_uf, cobertura_mensal_brasil, cobertura_mensal_uf, volume_revenda_semestral_brasil e volume_revenda_semestral_uf, todas as tabelas finais aprovadas do projeto, sem reprocessamento; malha das UFs do IBGE para o mapa.</dd>
+          <dt>Regras para as análises com IA</dt>
+          <dd>As respostas usam apenas os dados e cálculos deste painel. Informam sempre o combustível, a UF ou Brasil e o período ou os semestres considerados. Não completam, estimam ou substituem valores ausentes ("sem coleta" não é zero). Sinalizam semestres parciais, meses com cobertura reduzida e variações não comparáveis ou de baixa comparabilidade. Não calculam correlação nem relação entre preço e volume. Não atribuem a estados as vendas sem UF identificada ("NI"). Saldos negativos de volume são saldo líquido registrado na fonte, de causa não confirmada. Hipóteses sobre causas de variações são apresentadas como hipóteses, não como conclusão dos dados.</dd>
+          <dt>Avisos gerais</dt>
+          <dd>Preço: média simples dos postos pesquisados pela ANP; não representa todos os postos. Avisos de cobertura e de comparabilidade são informativos e não alteram os dados. Saldos negativos de volume registrados na fonte são mantidos (causa não confirmada).</dd>
+          <dt>Versões do projeto</dt>
+          <dd>Versão 2 do projeto: mesmos dados, cálculos e gráficos da versão 1, com assistente de IA integrado (recurso nativo do Claude, sem API paga). A versão 1, publicada como dashboard do tipo Data com o painel Fontes, continua disponível sem alteração.</dd>
+        </dl>
+      </div>
+    </details>
+    <button type="button" class="ia-abrir" id="ia-abrir" aria-controls="assistente" aria-expanded="false">Assistente de IA</button>
+  </div>
+</header>
+
+<div class="anp-filtros" id="filtros" role="group" aria-label="Filtros">
+  <label>Combustível
+    <select class="anp-sel" id="f-produto">
+      <option>Gasolina comum</option>
+      <option>Gasolina aditivada</option>
+      <option>Etanol hidratado</option>
+      <option>Diesel S10</option>
+      <option>Diesel S500</option>
+    </select>
+  </label>
+  <label>De
+    <select class="anp-sel" id="f-ini">
+      <option value="2S2021">2S2021 (parcial)</option><option>1S2022</option><option>2S2022</option><option>1S2023</option><option>2S2023</option><option>1S2024</option><option>2S2024</option><option>1S2025</option><option>2S2025</option><option>1S2026</option><option value="2S2026">2S2026 (parcial)</option>
+    </select>
+  </label>
+  <label>Até
+    <select class="anp-sel" id="f-fim">
+      <option value="2S2021">2S2021 (parcial)</option><option>1S2022</option><option>2S2022</option><option>1S2023</option><option>2S2023</option><option>1S2024</option><option>2S2024</option><option>1S2025</option><option>2S2025</option><option>1S2026</option><option value="2S2026">2S2026 (parcial)</option>
+    </select>
+  </label>
+  <label>UF
+    <select class="anp-sel" id="f-uf">
+      <option value="">Brasil</option>
+      <option value="AC">Acre</option><option value="AL">Alagoas</option><option value="AP">Amapá</option><option value="AM">Amazonas</option><option value="BA">Bahia</option><option value="CE">Ceará</option><option value="DF">Distrito Federal</option><option value="ES">Espírito Santo</option><option value="GO">Goiás</option><option value="MA">Maranhão</option><option value="MT">Mato Grosso</option><option value="MS">Mato Grosso do Sul</option><option value="MG">Minas Gerais</option><option value="PA">Pará</option><option value="PB">Paraíba</option><option value="PR">Paraná</option><option value="PE">Pernambuco</option><option value="PI">Piauí</option><option value="RJ">Rio de Janeiro</option><option value="RN">Rio Grande do Norte</option><option value="RS">Rio Grande do Sul</option><option value="RO">Rondônia</option><option value="RR">Roraima</option><option value="SC">Santa Catarina</option><option value="SP">São Paulo</option><option value="SE">Sergipe</option><option value="TO">Tocantins</option>
+    </select>
+  </label>
+  <button type="button" class="anp-btn" id="f-restaurar">Restaurar filtros</button>
+  <div class="anp-chip" id="chip-uf" hidden>UF selecionada: <b data-draw="chip_uf">—</b> <button type="button" class="anp-btn" id="f-brasil">Voltar para Brasil</button></div>
+  <p class="amostra" id="amostra">Amostra de <span data-draw="am_sem">—</span>: <span data-draw="am_postos" data-source="kpi" data-field="postos" data-row="0">—</span> postos · <span data-draw="am_mun" data-source="kpi" data-field="municipios" data-row="0">—</span> municípios pesquisados<span class="amostra-nota">. Média simples dos postos pesquisados pela ANP; não representa todos os postos.</span></p>
+</div>
+
+<div class="anp-banner" id="alerta-nacional" role="note" hidden>
+  <strong>Cobertura nacional reduzida</strong> em <span data-draw="ban_n" data-source="criticos">—</span> do período selecionado para <span data-draw="ban_prod">—</span>: <span data-draw="ban_meses" data-source="criticos">—</span>. Os valores desses meses são exibidos sem alteração; a amostra da ANP foi menor que o habitual.
+</div>
+
+<section class="anp-kpis" id="kpis">
+  <div class="card kpi" id="kpi-preco">
+    <h3>Preço médio</h3>
+    <div class="big dash-skeleton" data-draw="kpi_preco" data-source="kpi" data-field="preco_medio" data-row="0">—</div>
+    <p class="cap" data-draw="kpi_preco_cap">—</p>
+  </div>
+  <div class="card kpi" id="kpi-variacao">
+    <h3>Variação semestral (municípios comuns)</h3>
+    <div class="big dash-skeleton" data-draw="kpi_var" data-source="kpi" data-field="variacao_pct" data-row="0">—</div>
+    <p class="cap" data-draw="kpi_var_cap">—</p>
+    <p class="aviso" data-draw="kpi_var_aviso"></p>
+  </div>
+  <div class="card kpi" id="kpi-maior">
+    <h3>UF de maior preço</h3>
+    <div class="big dash-skeleton" data-draw="kpi_maior_uf" data-source="extremos" data-field="ufs" data-where="tipo=maior">—</div>
+    <p class="cap"><span data-draw="kpi_maior_valor" data-source="extremos" data-field="preco" data-where="tipo=maior">—</span> · comparação entre as 27 UFs</p>
+    <p class="cap" data-draw="kpi_pos" data-source="ufs"></p>
+  </div>
+  <div class="card kpi" id="kpi-menor">
+    <h3>UF de menor preço</h3>
+    <div class="big dash-skeleton" data-draw="kpi_menor_uf" data-source="extremos" data-field="ufs" data-where="tipo=menor">—</div>
+    <p class="cap"><span data-draw="kpi_menor_valor" data-source="extremos" data-field="preco" data-where="tipo=menor">—</span> · comparação entre as 27 UFs</p>
+  </div>
+</section>
+
+<section class="anp-analise" id="analise">
+  <div class="card painel-bloco" id="mapa">
+    <div class="bloco-topo">
+      <div class="bloco-tit"><h2>Preço médio por UF</h2><p class="cap" data-draw="mapa_cap">—</p></div>
+      <details class="info"><summary aria-label="Como ler o mapa">i</summary><div class="info-corpo"><p class="nota">Contorno pontilhado: mais da metade dos meses do período com cobertura reduzida na UF (os dados não são alterados). Hachurado: sem coleta no período. Clique em uma UF para filtrar; clique de novo para voltar ao Brasil.</p><p class="nota">Com uma UF selecionada, o mapa aproxima o estado. A visão é estadual: o painel não tem malha de municípios.</p></div></details>
+    </div>
+    <div class="map-area">
+      <div class="map-box dash-skeleton" data-draw="mapa" data-source="ufs malha"></div>
+      <div class="map-zoom" id="mapa-zoom" hidden>
+        <button type="button" class="map-voltar" id="mapa-voltar" aria-label="Voltar para a visão do Brasil">← Brasil</button>
+        <span class="map-uf" id="mapa-uf"></span>
+      </div>
+    </div>
+  </div>
+  <div class="card painel-bloco" id="ranking">
+    <div class="bloco-topo">
+      <div class="bloco-tit"><h2>Ranking das UFs</h2><p class="cap">Maior → menor preço médio do período</p></div>
+      <details class="info"><summary aria-label="Como ler o ranking">i</summary><div class="info-corpo"><p class="nota">Do maior para o menor preço médio do período. Preços iguais com 2 casas dividem a posição. Clique em uma UF para filtrar.</p></div></details>
+    </div>
+    <div class="rank-box dash-skeleton" data-draw="ranking" data-source="ufs"></div>
+  </div>
+  <section class="card painel-bloco" id="evolucao-precos">
+    <div class="bloco-topo">
+      <div class="bloco-tit"><h2>Evolução dos preços por semestre</h2><p class="cap" data-draw="precos_cap">—</p></div>
+      <details class="info"><summary aria-label="Como ler o gráfico de preços">i</summary><div class="info-corpo"><p class="nota">Linha mais forte: combustível selecionado no filtro. Faixas âmbar: semestres com cobertura nacional reduzida para o combustível selecionado. Pontos vazados e trechos tracejados: semestres parciais (2S2021 com 3 meses; 2S2026 com 4 meses). R$/litro, média simples dos registros.</p></div></details>
+    </div>
+    <div class="toggles" role="group" aria-label="Combustíveis exibidos no gráfico">
+      <label><input type="checkbox" class="anp-toggle" value="Gasolina comum" checked><span class="sw" style="background:#4c9aff"></span>Gasolina comum</label>
+      <label><input type="checkbox" class="anp-toggle" value="Gasolina aditivada" checked><span class="sw" style="background:#b197fc"></span>Gasolina aditivada</label>
+      <label><input type="checkbox" class="anp-toggle" value="Etanol hidratado" checked><span class="sw" style="background:#3ddc97"></span>Etanol hidratado</label>
+      <label><input type="checkbox" class="anp-toggle" value="Diesel S10" checked><span class="sw" style="background:#ffc247"></span>Diesel S10</label>
+      <label><input type="checkbox" class="anp-toggle" value="Diesel S500" checked><span class="sw" style="background:#ff7b72"></span>Diesel S500</label>
+    </div>
+    <div class="chart dash-skeleton" data-draw="precos" data-source="preco_sem_br preco_sem_uf criticos"></div>
+  </section>
+  <section class="card painel-bloco" id="evolucao-volume">
+    <div class="bloco-topo">
+      <div class="bloco-tit"><h2>Volume vendido a postos revendedores</h2><p class="cap" data-draw="vol_cap">—</p></div>
+      <details class="info"><summary aria-label="Como ler o gráfico de volume">i</summary><div class="info-corpo"><p class="nota">Volume vendido a postos revendedores — Gasolina C e Etanol hidratado. Fonte: ANP, vendas de combustíveis por segmento. Gráfico separado do de preços; o painel não relaciona preço e volume.</p></div></details>
+    </div>
+    <div class="leg">
+      <span><span class="sw" style="background:#4c9aff;height:10px;width:12px"></span>Gasolina C (comum, aditivada e premium)</span>
+      <span><span class="sw" style="background:#3ddc97;height:10px;width:12px"></span>Etanol hidratado</span>
+      <span style="color:#9fb2cf"><span class="sw hat"></span>Semestre parcial</span>
+    </div>
+    <div class="diesel" id="aviso-diesel" hidden>Volume de diesel não disponível no indicador principal (a fonte oficial não separa o diesel rodoviário vendido a postos).</div>
+    <div class="chart dash-skeleton" data-draw="volume" data-source="vol_sem_br vol_sem_uf"></div>
+  </section>
+</section>
+
+<footer class="anp-foot" id="rodape">
+  <p>Fontes: ANP — Levantamento de Preços de Combustíveis (LPC) e Vendas de combustíveis por segmento; IBGE — malha das unidades da federação. Dados até <span data-draw="ref" data-source="cob_br">—</span>. Preço: média simples dos postos pesquisados; avisos de cobertura e comparabilidade não alteram os dados. Versão 2 do projeto; a versão 1 continua disponível sem alteração.</p>
+</footer>
+</div>
