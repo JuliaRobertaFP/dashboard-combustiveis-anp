@@ -4,7 +4,7 @@
 
 Painel interativo de **preços ao consumidor** e **volume vendido a postos revendedores** no Brasil, de outubro de 2021 a outubro de 2026, por unidade da federação. O projeto cobre todo o caminho: download das fontes públicas, ETL com validação, tabelas aprovadas, decisões metodológicas registradas e o dashboard, com um assistente de IA que responde sobre os dados exibidos.
 
-**Demonstração em vídeo (50 segundos, com narração):**
+**Demonstração em vídeo (50 segundos, ative o som para ouvir a narração):**
 
 
 
