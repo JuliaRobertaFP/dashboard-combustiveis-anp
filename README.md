@@ -6,7 +6,7 @@ Painel interativo de **preços ao consumidor** e **volume vendido a postos reven
 
 - **Dashboard V2:** [abrir no Claude](https://claude.ai/artifact/WTsowxNnCzrYB7G72UA3o6)
 - **Relatório executivo, estudo de caso TransHorizonte:** [`docs/relatorio_executivo_transhorizonte_v7.md`](docs/relatorio_executivo_transhorizonte_v7.md), com a estratégia de abastecimento de uma transportadora fictícia: onde comprar diesel em cada rota, economia potencial, condições e riscos
-- **Panorama do mercado, 2021 a 2026:** [`docs/panorama_mercado_combustiveis.pdf`](docs/panorama_mercado_combustiveis.pdf), complemento ao relatório executivo com os principais movimentos de preço e volume ([versão para leitura no GitHub](docs/panorama_mercado_combustiveis.md) e [anexo técnico](docs/anexo_tecnico_mercado.md))
+- **Relatório analítico do mercado, 2021 a 2026:** [`docs/panorama_mercado_combustiveis.pdf`](docs/panorama_mercado_combustiveis.pdf), complemento ao relatório executivo com os principais movimentos de preço e volume ([versão para leitura no GitHub](docs/panorama_mercado_combustiveis.md) e [anexo técnico](docs/anexo_tecnico_mercado.md))
 - **Relatório executivo para gestão de frota:** [`docs/relatorio_executivo_frota.md`](docs/relatorio_executivo_frota.md), versão curta, centrada no diesel, sobre o cenário geral de preços
 
 ## Principais resultados
