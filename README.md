@@ -4,6 +4,14 @@
 
 Painel interativo de **preços ao consumidor** e **volume vendido a postos revendedores** no Brasil, de outubro de 2021 a outubro de 2026, por unidade da federação. O projeto cobre todo o caminho: download das fontes públicas, ETL com validação, tabelas aprovadas, decisões metodológicas registradas e o dashboard, com um assistente de IA que responde sobre os dados exibidos.
 
+**Demonstração em vídeo (50 segundos, com narração):**
+
+
+
+https://github.com/user-attachments/assets/61fbc2a6-29bc-496c-a642-38f6893bb6f5
+
+
+
 - **Dashboard V2:** [abrir no Claude](https://claude.ai/artifact/WTsowxNnCzrYB7G72UA3o6)
 - **Relatório executivo, estudo de caso TransHorizonte:** [`docs/relatorio_executivo_transhorizonte_v7.md`](docs/relatorio_executivo_transhorizonte_v7.md), com a estratégia de abastecimento de uma transportadora fictícia: onde comprar diesel em cada rota, economia potencial, condições e riscos
 - **Relatório analítico do mercado, 2021 a 2026:** [`docs/panorama_mercado_combustiveis.pdf`](docs/panorama_mercado_combustiveis.pdf), complemento ao relatório executivo com os principais movimentos de preço e volume ([versão para leitura no GitHub](docs/panorama_mercado_combustiveis.md) e [anexo técnico](docs/anexo_tecnico_mercado.md))
